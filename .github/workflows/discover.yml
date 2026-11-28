@@ -1,0 +1,82 @@
+name: Autonomous discovery
+on:
+  push:
+    branches: [main]
+    paths-ignore: ["data/**"]
+  schedule:
+    - cron: '17 */2 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: discovery
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    outputs:
+      source_revision: ${{ steps.source.outputs.revision }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest test_engine -v
+      - id: scan
+        run: python engine.py
+        continue-on-error: true
+      - name: Publish discovery snapshot and run evidence
+        run: |
+          git config user.name 'htup-discovery[bot]'
+          git config user.email 'htup-discovery[bot]@users.noreply.github.com'
+          git add data/discoveries.json
+          git diff --cached --quiet || git commit -m 'Refresh source discovery ledger'
+          git push
+      - id: source
+        run: echo "revision=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - name: Surface total source failure
+        if: steps.scan.outcome == 'failure'
+        run: echo '::warning::All feeds failed or worker errored; inspect run ledger.'
+      - name: Stage public site
+        run: |
+          python build.py
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+  deploy:
+    needs: scan
+    permissions:
+      pages: write
+      id-token: write
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy public snapshot
+        id: deployment
+        uses: actions/deploy-pages@v4
+      - name: Verify deployed source and snapshot bytes
+        env:
+          SITE_URL: ${{ steps.deployment.outputs.page_url }}
+          EXPECTED_REVISION: ${{ needs.scan.outputs.source_revision }}
+        run: |
+          python - <<'PYVERIFY'
+          import hashlib, json, os, time, urllib.request
+          base = os.environ['SITE_URL'].rstrip('/')
+          for attempt in range(12):
+              try:
+                  def get(name):
+                      return urllib.request.urlopen(base+'/'+name+'?run='+os.environ['GITHUB_RUN_ID'], timeout=20).read()
+                  receipt = json.loads(get('release.json'))
+                  expected = os.environ['EXPECTED_REVISION']
+                  # The scan may have committed a fresh data snapshot after this run began.
+                  assert receipt['sourceRevision'] == expected
+                  for name, digest in receipt['files'].items():
+                      assert hashlib.sha256(get(name)).hexdigest() == digest, name
+                  print('PASS live release receipt and public file hashes', receipt['sourceRevision'])
+                  break
+              except Exception:
+                  if attempt == 11: raise
+                  time.sleep(5)
+          PYVERIFY

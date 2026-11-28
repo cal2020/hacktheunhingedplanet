@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "items": [
+    {
+      "id": "AUTO-a40a7defd74adada",
+      "title": "Federal website accessibility failures",
+      "url": "https://www.gao.gov/products/gao-27-107934",
+      "published": "2026-11-19",
+      "source": "GAO reports",
+      "category": "Technology",
+      "summary": "GAO found nine of 23 agencies had not corrected reported accessibility defects by May 2026.",
+      "origin": "source-checked snapshot",
+      "discovered_at": "2026-11-28T03:24:10+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-5759548ced471a83",
+      "title": "Underused Commerce Department offices",
+      "url": "https://www.gao.gov/products/gao-27-108813",
+      "published": "2026-11-19",
+      "source": "GAO reports",
+      "category": "Economy",
+      "summary": "GAO found that about 59% of 351 Commerce office locations fell below the utilization benchmark in early 2026.",
+      "origin": "source-checked snapshot",
+      "discovered_at": "2026-11-28T03:24:10+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-318bab93097c6ea3",
+      "title": "Medicare fraud risk management gaps",
+      "url": "https://www.gao.gov/products/gao-27-109072",
+      "published": "2026-11-18",
+      "source": "GAO reports",
+      "category": "Health",
+      "summary": "GAO identified gaps in Medicare fee-for-service fraud risk assessment, including likelihood and impact assessment.",
+      "origin": "source-checked snapshot",
+      "discovered_at": "2026-11-28T03:24:10+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-2231ce2d314ae5f1",
+      "title": "Federal prison death review and family communication gaps",
+      "url": "https://www.gao.gov/products/gao-27-108744",
+      "published": "2026-11-16",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "GAO reported gaps in tracking problems identified during death investigations and in guidance for communication with families.",
+      "origin": "source-checked snapshot",
+      "discovered_at": "2026-11-28T03:24:10+00:00",
+      "signal": true
+    }
+  ],
+  "runs": [
+    {
+      "at": "2026-11-28T03:25:06+00:00",
+      "mode": "live feed attempt",
+      "added": 0,
+      "revised": 0,
+      "sources": [
+        {
+          "source": "GAO reports",
+          "url": "https://www.gao.gov/rss/reports.xml",
+          "status": "error",
+          "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+        },
+        {
+          "source": "FTC consumer protection",
+          "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
+          "status": "error",
+          "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+        },
+        {
+          "source": "FTC competition",
+          "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
+          "status": "error",
+          "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+        }
+      ]
+    }
+  ]
+}
