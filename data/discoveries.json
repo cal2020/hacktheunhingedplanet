@@ -996,9 +996,50 @@
       "origin": "feed",
       "discovered_at": "2026-11-28T03:54:16+00:00",
       "signal": true
+    },
+    {
+      "id": "AUTO-4c38e01f2e2aa26a",
+      "title": "FTC Takes Historic Action Against Multilevel Marketing Operator Amway for Unfair and Deceptive Business Practices",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/09/ftc-takes-historic-action-against-multilevel-marketing-operator-amway-unfair-deceptive-business",
+      "published": "Thu, 17 Sep 2026 08:00:00 -0400",
+      "source": "FTC consumer protection",
+      "category": "Governance",
+      "summary": "Amway Corp., one of the largest multilevel marketing companies in the U.S., and two of its affiliates—World Wide Group, L.L.C. (WWG) and Leadership Team Development Inc. (LTD)—will pay $225 million to resolve allegations from the Federal Trade Commission and the state of Washington that the companies use unfair and deceptive tactics to recruit members to its direct selling and multilevel marketing opportunity. The monetary relief to be paid by Amway and its affiliates under the proposed order marks the largest monetary recovery obtained in an FTC action against a multilevel marketing company, nearly all of which will be used as redress to consumers harmed by Amway and its affiliates’ allegedly deceptive tactics. Amway offers a moneymaking opportunity that it claims gives individuals, referred to as Independent Business Owners (IBOs), the chance to own and operate their own business selling a variety of consumer products, ranging from nutritional supplements to energy drinks to health and beauty products. In their complaint , the FTC and Washington allege that Amway and two of its affiliates, WWG and LTD, use a variety of deceptive and unfair tactics, including misrepresentations ab",
+      "origin": "feed",
+      "discovered_at": "2026-11-28T13:13:32+00:00",
+      "signal": true
     }
   ],
   "runs": [
+    {
+      "at": "2026-11-28T13:13:32+00:00",
+      "mode": "live feed attempt",
+      "added": 1,
+      "revised": 0,
+      "sources": [
+        {
+          "source": "GAO reports",
+          "url": "https://www.gao.gov/rss/reports.xml",
+          "status": "ok",
+          "candidates": 25,
+          "skipped": 0
+        },
+        {
+          "source": "FTC consumer protection",
+          "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
+          "status": "ok",
+          "candidates": 29,
+          "skipped": 1
+        },
+        {
+          "source": "FTC competition",
+          "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
+          "status": "ok",
+          "candidates": 28,
+          "skipped": 2
+        }
+      ]
+    },
     {
       "at": "2026-11-28T03:54:16+00:00",
       "mode": "live feed attempt",
