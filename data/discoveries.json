@@ -1008,9 +1008,62 @@
       "origin": "feed",
       "discovered_at": "2026-11-28T13:13:32+00:00",
       "signal": true
+    },
+    {
+      "id": "AUTO-cdc30743fa9916f6",
+      "title": "DOD Fiscal Management: Clarifying Organizational Responsibilities and Authority Would Help Address Financial and Fraud Risks",
+      "url": "https://www.gao.gov/products/gao-27-108941",
+      "published": "Mon, 30 Nov 2026 07:27:35 -0500",
+      "source": "GAO reports",
+      "category": "Economy",
+      "summary": "What GAO Found Within the Department of Defense (DOD), the Office of the Under Secretary of Defense, Comptroller (Comptroller) leads financial and fraud risk management. However, GAO found limitations in management organizational structures and authority to provide long-term, department-wide leadership, affecting support for the warfighter and military readiness. Elements Needed for Successful Financial and Fraud Risk Management Financial management: In 2026, DOD embarked on a new financial audit approach to reach a clean financial statement audit opinion by 2028. It has involved structural changes, such as the establishment of the Joint Task Force Audit to lead the audit effort. Yet the key oversight entity tasked with leading long-term financial management has not been active since September 2025, and its future role is unclear. Further, the responsible entity—the Comptroller—for financial management lacks authority to enforce policy or hold the military departments accountable for financial management. While the focus on reaching a clean audit opinion is a generally positive step, structural challenges and lack of authority to enforce decisions risk hindering DOD’s ability to en",
+      "origin": "feed",
+      "discovered_at": "2026-11-30T15:41:43+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-52bb993d5dd81237",
+      "title": "Federal Real Property: Information on the Relocation of the Department of Housing and Urban Development Headquarters",
+      "url": "https://www.gao.gov/products/gao-27-109018",
+      "published": "Mon, 30 Nov 2026 07:37:01 -0500",
+      "source": "GAO reports",
+      "category": "Economy",
+      "summary": "What GAO Found In June 2025, the Department of Housing and Urban Development (HUD) and the General Services Administration (GSA) announced that HUD would leave the Robert C. Weaver building in Washington D.C., and relocate its headquarters to a building in Alexandria, Virginia, that was, at the time, the headquarters for the National Science Foundation (NSF). The Weaver building had long been known to need substantial repairs, and both HUD’s and NSF’s buildings were significantly underutilized. In 2025, GSA secured a new lease for smaller space in Alexandria for NSF. GSA saw both relocations as part of its broader efforts to right size the federal real property portfolio, improve building utilization, and save money. GSA used its established leasing and space management processes to relocate HUD’s headquarters, according to GSA officials. However, two unique factors enabled GSA to move HUD into its new headquarters building more quickly than would typically occur. First, since HUD chose to relocate into an already GSA-controlled lease, GSA was able to swap HUD for NSF as the tenant agency. As a result, the multiple rounds of congressional approval required for new leases of this si",
+      "origin": "feed",
+      "discovered_at": "2026-11-30T15:41:43+00:00",
+      "signal": true
     }
   ],
   "runs": [
+    {
+      "at": "2026-11-30T15:41:43+00:00",
+      "mode": "live feed attempt",
+      "added": 2,
+      "revised": 0,
+      "sources": [
+        {
+          "source": "GAO reports",
+          "url": "https://www.gao.gov/rss/reports.xml",
+          "status": "ok",
+          "candidates": 23,
+          "skipped": 2
+        },
+        {
+          "source": "FTC consumer protection",
+          "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
+          "status": "ok",
+          "candidates": 29,
+          "skipped": 1
+        },
+        {
+          "source": "FTC competition",
+          "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
+          "status": "ok",
+          "candidates": 28,
+          "skipped": 2
+        }
+      ]
+    },
     {
       "at": "2026-11-30T03:31:53+00:00",
       "mode": "live feed attempt",
