@@ -1032,9 +1032,62 @@
       "origin": "feed",
       "discovered_at": "2026-11-30T15:41:43+00:00",
       "signal": true
+    },
+    {
+      "id": "AUTO-20a8fe8c6ceca951",
+      "title": "Institute of Education Sciences: Staff Reductions and Lack of Planning May Put Research, Evaluation, and Statistics At Risk",
+      "url": "https://www.gao.gov/products/gao-27-109041",
+      "published": "Tue, 01 Dec 2026 07:18:44 -0500",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "What GAO Found In 2025, the Department of Education reduced the number of staff in the Institute of Education Sciences (IES) by about 90 percent, from 192 to 22 staff, primarily through a reduction in force (RIF) (see fig.). According to Education officials, these reductions resulted in a loss of skillsets that IES later determined it needed. Education also terminated over 100 IES contracts, according to GAO’s analysis of federal contracting data. It did so without consulting IES’s Acting Director, according to Education officials. Afterward, IES identified contracts for Education to consider reinstating, renegotiating, or replacing, based on essential statutory timelines or continuity needs. Institute of Education Sciences Positions Eliminated by 2025 Reduction in Force IES has not developed a strategic vision or a workforce plan articulating its workforce needs. According to Education’s court filings, at the time of the March 2025 RIF, Education determined that IES needed 20 staff to meet its statutory responsibilities. Neither Education nor IES produced any documentation or analysis to support this staffing level. In September 2025, IES began to rebuild its workforce. IES rehire",
+      "origin": "feed",
+      "discovered_at": "2026-12-02T05:54:24+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-3b63e1632852a9bd",
+      "title": "Consumer Financial Protection Bureau: Significant Changes to Agency Priorities and Workforce",
+      "url": "https://www.gao.gov/products/gao-27-108672",
+      "published": "Tue, 01 Dec 2026 13:46:41 -0500",
+      "source": "GAO reports",
+      "category": "Economy",
+      "summary": "What GAO Found In 2025 and 2026, the Consumer Financial Protection Bureau (CFPB) announced changes to the focus and conduct of its supervision and enforcement activities, reducing the scope of both. According to CFPB, these changes were designed to reduce regulatory burden and respect statutory limits on its authority. CFPB closed 83 percent of its ongoing examinations and dismissed or withdrew 57 percent of its enforcement cases, reporting that they were not aligned with its new priorities. Since implementing its new priorities, CFPB has conducted fewer examinations than it has historically and has initiated one enforcement action. Key Elements Described in CFPB’s Supervision and Enforcement Priorities CFPB’s new priorities reduce federal oversight of state-supervised financial institutions. For example, CFPB will deprioritize supervision of institutions where states have and exercise ample authority. CFPB has not identified which institutions meet these criteria. Given that supervision varies by state and CFPB has not defined ample authority, it is unknown which institutions will be deprioritized. CFPB also stopped coordinating on and participating in multistate examinations and ",
+      "origin": "feed",
+      "discovered_at": "2026-12-02T05:54:24+00:00",
+      "signal": true
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-02T05:54:25+00:00",
+      "mode": "live feed attempt",
+      "added": 2,
+      "revised": 0,
+      "sources": [
+        {
+          "source": "GAO reports",
+          "url": "https://www.gao.gov/rss/reports.xml",
+          "status": "ok",
+          "candidates": 23,
+          "skipped": 2
+        },
+        {
+          "source": "FTC consumer protection",
+          "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
+          "status": "ok",
+          "candidates": 29,
+          "skipped": 1
+        },
+        {
+          "source": "FTC competition",
+          "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
+          "status": "ok",
+          "candidates": 28,
+          "skipped": 2
+        }
+      ]
+    },
     {
       "at": "2026-12-01T07:01:40+00:00",
       "mode": "live feed attempt",
