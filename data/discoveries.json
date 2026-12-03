@@ -1056,9 +1056,50 @@
       "origin": "feed",
       "discovered_at": "2026-12-02T05:54:24+00:00",
       "signal": true
+    },
+    {
+      "id": "AUTO-b5677be138670ccf",
+      "title": "FTC Releases Annual Report on Ethanol Market Concentration",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-releases-annual-report-ethanol-market-concentration",
+      "published": "Wed, 02 Dec 2026 07:00:00 -0500",
+      "source": "FTC competition",
+      "category": "Economy",
+      "summary": "The Federal Trade Commission yesterday released its 2026 Report on Ethanol Market Concentration . Consistent with findings in prior years, this report concludes that, “the level of concentration and number of participants in the U.S. ethanol production industry continue to suggest that the exercise of national market power to set supracompetitive prices, or to coordinate on price and output levels, is unlikely.” The Clean Air Act, as amended by the Energy Policy Act of 2005, directs the Commission to perform an annual review of market concentration in the ethanol production industry “to determine whether there is sufficient competition among industry participants to avoid price-setting and other anticompetitive behavior.” The Commission vote to approve the report was 2–0.",
+      "origin": "feed",
+      "discovered_at": "2026-12-03T07:47:12+00:00",
+      "signal": true
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-03T07:47:12+00:00",
+      "mode": "live feed attempt",
+      "added": 1,
+      "revised": 0,
+      "sources": [
+        {
+          "source": "GAO reports",
+          "url": "https://www.gao.gov/rss/reports.xml",
+          "status": "ok",
+          "candidates": 23,
+          "skipped": 2
+        },
+        {
+          "source": "FTC consumer protection",
+          "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
+          "status": "ok",
+          "candidates": 29,
+          "skipped": 1
+        },
+        {
+          "source": "FTC competition",
+          "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
+          "status": "ok",
+          "candidates": 28,
+          "skipped": 2
+        }
+      ]
+    },
     {
       "at": "2026-12-02T05:54:25+00:00",
       "mode": "live feed attempt",
