@@ -1068,9 +1068,182 @@
       "origin": "feed",
       "discovered_at": "2026-12-03T07:47:12+00:00",
       "signal": true
+    },
+    {
+      "id": "AUTO-1222bd651b97ee44",
+      "title": "Science & Tech Spotlight: Moon Mining",
+      "url": "https://www.gao.gov/products/gao-27-109433",
+      "published": "Thu, 03 Dec 2026 07:30:06 -0500",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "Why This Matters The “lunar economy” reportedly could generate more than $300 billion in economic value by 2050. Part of that could come from extracting valuable resources, like helium-3. Moon mining might also enable a long-term U.S. presence on the moon and support deep space exploration. Key Takeaways A successful moon mining mission would require developing supporting lunar infrastructure first. Activities on the moon face intense challenges, including extreme temperatures, radiation, and abrasive dust. Policymakers will need to consider the potential for international disputes and how to prioritize technologies that support moon mining. The Technology What is it? Moon mining is the extraction of resources from the moon’s surface. It could supply resources for use in space or on the moon—like oxygen and water. This is important to support operations on the moon and deep space exploration. The moon’s surface also holds materials—like rare earth minerals and helium-3—that could be sold commercially on Earth. What needs to happen first? Before any mining on the moon, a suite of new infrastructure will be needed, including water supply, power, and roads. NASA has ranked infrastruct",
+      "origin": "feed",
+      "discovered_at": "2026-12-04T06:52:28+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-9a208351b5c10b32",
+      "title": "Weapon Systems Acquisition: Military Services’ Requirements and Portfolio Management Reforms Risk Missing Goals",
+      "url": "https://www.gao.gov/products/gao-27-107782",
+      "published": "Thu, 03 Dec 2026 08:12:33 -0500",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "What GAO Found The Department of Defense’s (DOD) traditional policies for determining capability requirements and managing portfolios of acquisition programs to fulfill those requirements have been hampered by systemic weaknesses. These weaknesses include challenges incorporating user feedback and sharing data, and they contributed to DOD spending billions of dollars on new capabilities that did not consistently meet warfighters’ needs and timelines. To better position DOD to deliver relevant and timely capabilities to warfighters, the military services are reforming their requirements and capability portfolio management policies. GAO compared each military service’s planned reforms to leading practices for agile portfolio management, which are the practices leading companies use to develop timely, innovative capabilities. The reform plans contained some aspects of leading practices, such as ensuring stakeholders provide input to portfolio managers’ decisions. However, the reform plans did not fully align with other leading practices, such as using iterative development or empowering portfolio managers to make trade-offs. Alignment of Military Services’ Planned Policy Reforms with ",
+      "origin": "feed",
+      "discovered_at": "2026-12-04T06:52:28+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-f00a4a657604c990",
+      "title": "Immigration Detention: Additional Actions Needed to Ensure Appropriate Medical Care",
+      "url": "https://www.gao.gov/products/gao-27-108039",
+      "published": "Thu, 03 Dec 2026 08:04:26 -0500",
+      "source": "GAO reports",
+      "category": "Health",
+      "summary": "What GAO Found ICE has established various sets of standards for immigration detention that define how detention facilities should operate. The standards generally outline that detained noncitizens shall have access to appropriate medical, dental, and mental health care, including emergency services. The ICE Health Service Corps is responsible for overseeing detention facilities’ compliance with the standards pertaining to medical care and, in some facilities, providing medical care directly. Several changes pose potential risks to ICE’s provision of medical care (see figure). For example, ICE is moving many facilities onto different sets of standards to reduce the number of standards used across facilities. However, ICE’s different sets of standards contain some different requirements, and ICE has not identified how this move may affect the provision of medical care. Key Changes Posing Potential Risks to Ensuring Appropriate Medical Care in U.S. Immigration and Customs Enforcement (ICE) Facilities Further, ICE’s average daily population has increased and has more complex medical needs than in the past, according to ICE officials and data. This presents challenges for providing app",
+      "origin": "feed",
+      "discovered_at": "2026-12-04T06:52:28+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-9c040e62c466d84b",
+      "title": "Older Americans: Factors Associated with Household Income and Policy Options to Improve Support for Individuals as They Age",
+      "url": "https://www.gao.gov/products/gao-27-108417",
+      "published": "Thu, 03 Dec 2026 08:09:53 -0500",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "What GAO Found Factors including educational attainment, health conditions, marital status, and race and ethnicity are associated with income for middle-aged and older adults, according to GAO’s analysis of survey data from the University of Michigan’s Health and Retirement Study (HRS). For example, GAO found that middle-aged individuals living in households where the individual or their spouse had a college degree were more likely to live in the highest income households. Once individuals were in their early-to-mid 60s, generally, those with at least a college degree were more likely to experience steady or increasing household income than those without one, for individuals who entered the survey with household income at 151–400 percent or 401–900 percent of the poverty threshold. For some cohorts and income groups a decade into the survey, going from having been married to unmarried was associated with a reduction in household income. Federal programs have provided income and health care benefits to most older Americans, according to GAO’s analysis of HRS data. For example, Social Security Old-Age and Survivors Insurance benefits contributed a median of 100 percent of household i",
+      "origin": "feed",
+      "discovered_at": "2026-12-04T06:52:28+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-bf9ca3de2dd70b88",
+      "title": "Cost Accounting Standards: Government Is Making Progress Conforming to Generally Accepted Accounting Principles",
+      "url": "https://www.gao.gov/products/gao-27-108911",
+      "published": "Thu, 03 Dec 2026 08:01:29 -0500",
+      "source": "GAO reports",
+      "category": "Economy",
+      "summary": "What GAO Found Cost Accounting Standards (CAS) help ensure that contractors appropriately allocate costs to government contracts. In contrast, the Generally Accepted Accounting Principles (GAAP) are used by commercial firms to recognize and measure costs reported in their financial statements. While each serve contrasting purposes, the differences between CAS and GAAP have narrowed over time and created opportunities for elimination or modification of certain CAS requirements. The goals of conforming CAS to GAAP include reducing the burden on contractors while still protecting the government’s interests. The CAS Board took a number of steps in the last 2 years to conform CAS to GAAP. For example, in July 2026, it issued a final rule that eliminated some CAS requirements that were determined to have significant overlap with GAAP. GAO found that agencies made progress addressing most of the CAS-related provisions in recent legislation. For example, in September 2026, the CAS Board issued a final rule to increase the thresholds for contracts that are subject to CAS requirements. These increases will likely result in fewer CAS-covered contracts and the number of contractors subject to ",
+      "origin": "feed",
+      "discovered_at": "2026-12-04T06:52:28+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-7d7b8708a88c9569",
+      "title": "Grants Management: HHS’s New Review Process Increased Payment Time Frames and Created Challenges for Grantees",
+      "url": "https://www.gao.gov/products/gao-27-108410",
+      "published": "Thu, 03 Dec 2026 09:50:18 -0500",
+      "source": "GAO reports",
+      "category": "Economy",
+      "summary": "What GAO Found The Department of Health and Human Services (HHS) Administration for Children and Families (ACF) and Administration for Community Living (ACL) implemented new processes in 2025 to review grant awards and payment requests in response to executive orders and administration priorities. For example, ACF and ACL used an artificial intelligence tool to review grant awards and applications for concepts found in the executive orders, such as “diversity, equity, and inclusion.” However, HHS leadership made final decisions to modify or terminate awards. HHS also changed its Payment Management System (PMS), which it uses to process grant payments, to interface with the new Defend the Spend (DTS) system. According to HHS officials, DTS is an external federal system that HHS began using in April 2025 to review grant payment requests before approving the disbursement of funds, in response to an executive order. However, GAO found that HHS did not document controls for protecting the exchange of information between PMS and DTS in the PMS system security plan. Therefore, it is unclear whether HHS implemented appropriate system controls. Adequate documentation of system controls help",
+      "origin": "feed",
+      "discovered_at": "2026-12-04T06:52:28+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-6735189647332011",
+      "title": "K-12 Education: Accountability Requirements in Selected State Universal School Choice Programs Vary",
+      "url": "https://www.gao.gov/products/gao-27-109147",
+      "published": "Thu, 03 Dec 2026 07:51:35 -0500",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "What GAO Found Three selected states—Arizona, Florida, and Indiana—had fewer academic, financial, and administrative accountability requirements for private schools participating in their universal choice programs than for their public schools (see figure). For example, none of these states required participating private schools to conduct routine financial audits, whereas all three states require their public schools to conduct them. Figure: Accountability Requirements for Private Schools Participating in Selected Universal Choice Programs Compared with Public Schools, as of October 2026 Notes: GAO analyzed requirements in Arizona’s Empowerment Scholarship Account, Florida’s Family Empowerment Scholarship for Educational Options, and Indiana’s Choice Scholarship Program. GAO did not independently review state laws and regulations. Specific requirements vary by program. aFlorida requires participating private schools with 30 or more scholarship students to publicly report the performance of the schools. State auditors in Arizona and Florida conducted reviews in which they found instances of fraud, waste, abuse, and improper use of funds in their universal choice programs. These rev",
+      "origin": "feed",
+      "discovered_at": "2026-12-04T06:52:28+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-a2b40a2ed0556660",
+      "title": "Excepted Activities: Opportunities Exist to Improve GAO's Shutdown Planning and Communication for Employees",
+      "url": "https://www.gao.gov/products/oig-27-01",
+      "published": "Thu, 03 Dec 2026 10:22:59 -0500",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "What the OIG Found From October 1, 2025, to November 12, 2025, GAO experienced a lapse in its annual appropriations, also known as a “government shutdown.” In accordance with the Antideficiency Act (ADA), GAO can except activities from a shutdown that are necessary to protect from an imminent threat to life or property, to execute and support constitutional powers, or to shut down operations. GAO can except employees to perform these activities. The agency’s internal guidance—the GAO Shutdown Plan—requires it to document designations and justifications for excepted activities and employees during a shutdown. The OIG found that GAO generally documented its decisions for designating mission-related activities as excepted during the fiscal year (FY) 2026 government shutdown but did not do so consistently for operations support activities. As a result, GAO could not demonstrate that 28 operations support activities were designated as excepted at the time of the shutdown. As such, the agency does not have a full and accurate record of the work that was authorized to continue, increasing its risk of an ADA violation. The OIG also found that some employees incorrectly charged time for act",
+      "origin": "feed",
+      "discovered_at": "2026-12-04T06:52:28+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-dd9566fb343f174a",
+      "title": "Spray Foam Genie Settles FTC Charges the Franchisor Violated the Franchise Rule",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/spray-foam-genie-settles-ftc-charges-franchisor-violated-franchise-rule",
+      "published": "Thu, 03 Dec 2026 07:00:00 -0500",
+      "source": "FTC consumer protection",
+      "category": "Governance",
+      "summary": "Spray Foam Genie (SFG) franchisor and its principals will be required to allow franchisees to rescind their franchise contracts without penalty as part of a settlement of Federal Trade Commission allegations that they engaged in deceptive conduct that violated the FTC Act and the Franchise Rule. According to the FTC’s complaint, since at least October 2022, SFG and its principals , Gregory Longe and Kevin Longe, deceptively promoted their residential and commercial spray foam insulation franchise opportunity as an affordable, high-reward investment, with false promises of high income potential in a booming industry. “Spray Foam Genie misled franchisees with deceptive claims about the profitability of its franchises,” said Christopher Mufarrige, Director of the FTC’s Bureau of Consumer Protection. “The company also violated the law by making financial performance claims it could not substantiate. The FTC will continue taking strong action to protect workers, entrepreneurs and small businesses from deceptive practices.” The complaint alleges that investment in the SFG franchise is substantial, and the financial stakes are high. For example, to join the franchise, franchisees must pay",
+      "origin": "feed",
+      "discovered_at": "2026-12-04T06:52:28+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-9030245c745508b8",
+      "title": "FTC Sends Payments to Consumers Harmed by Leader Automotive Group’s Deceptive Pricing Practices",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-sends-payments-consumers-harmed-leader-automotive-groups-deceptive-pricing-practices",
+      "published": "Thu, 03 Dec 2026 07:00:00 -0500",
+      "source": "FTC consumer protection",
+      "category": "Governance",
+      "summary": "The Federal Trade Commission is sending more than $19.6 million to consumers harmed by Leader Automotive Group and its parent company, AutoCanada Inc. The FTC and the State of Illinois filed a December 2024 complaint alleging that Leader Automotive Group advertised vehicles at deceptively low prices and then increased costs by charging consumers for unwanted, unauthorized or uninstalled add-ons, as well as by charging undisclosed fees. The complaint also alleged that the dealership group used fake online reviews to boost its reputation. Image The FTC is mailing checks to 37,193 affected consumers. Recipients should cash or deposit their checks within 90 days, as indicated on the check. Consumers who have questions about their payment should contact the refund administrator, JND Legal Administration, at 1-844-924-0850, or visit the FTC website to view frequently asked questions about the redress process. The Commission never requires people to pay money or provide account information to get a payment. The Commission’s interactive dashboards for redress data provides a state-by-state breakdown of redress in FTC cases. In 2025, FTC actions led to more than $435 million in redress to c",
+      "origin": "feed",
+      "discovered_at": "2026-12-04T06:52:28+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-650ccbc78916bb78",
+      "title": "FTC Urges Court to Reject the District of Columbia’s Attempt to Twist Deception Law to Impose Liability for Failure to Disclose Alleged Climate Impacts of Gasoline",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-urges-court-reject-district-columbias-attempt-twist-deception-law-impose-liability-failure",
+      "published": "Thu, 03 Dec 2026 07:00:00 -0500",
+      "source": "FTC consumer protection",
+      "category": "Environment",
+      "summary": "The Federal Trade Commission filed an amicus brief in support of the defendants in District of Columbia v. Exxon Mobil Corp. et al., a case pending in District of Columbia Superior Court. The brief urges the court to evaluate the District’s deception claims under the Commission’s and federal courts’ longstanding interpretations of Section 5 of the FTC Act and the Commission’s Green Guides, and to reject the District’s attempt to stretch deception law to reach claims premised on defendants’ failure to disclose that gasoline is a fossil fuel that contributes to climate change. The District alleges that the defendants—BP, Chevron, ExxonMobil and Shell—“have systematically and intentionally misled consumers in Washington, DC . . . about the central role their products play in causing climate change.” It claims that the companies are overstating their investment in lower-carbon energy, misleadingly advertising certain fuels and oils as “clean” or “green” and failing to disclose that these products are fossil fuels that contribute to climate change. The District brings its claims under the D.C. Consumer Protection Procedures Act (CPPA). The CPPA says ‘due consideration and weight shall b",
+      "origin": "feed",
+      "discovered_at": "2026-12-04T06:52:28+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-9471babb1a7cc6da",
+      "title": "FTC, States Move to Block Cintas’s Acquisition of Rival UniFirst",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-move-block-cintass-acquisition-rival-unifirst",
+      "published": "Thu, 03 Dec 2026 07:00:00 -0500",
+      "source": "FTC competition",
+      "category": "Governance",
+      "summary": "The Federal Trade Commission, seven states and the District of Columbia filed a lawsuit to block Cintas’s $5.5 billion acquisition of its chief rival, UniFirst, alleging the deal will dramatically reduce competition, raise prices and reduce the quality of uniform rental and laundry services used by businesses employing millions of Americans across the country. The transaction would combine the top two uniform rental and laundry service providers in the United States—further consolidating an already concentrated market, according to the FTC’s complaint , which was joined by attorneys general from California, Colorado, Massachusetts, Minnesota, New York, Pennsylvania and Texas as well as the District of Columbia. “Many Americans rely on Cintas and UniFirst to provide them clean and safe workwear each day. And many American businesses rely on these firms to allow them to focus on their work driving the economy,” said Daniel Guarnera, Director of the FTC’s Bureau of Competition. “By combining two of the three biggest players in an already concentrated market, this transaction will drive up costs for uniform rental and laundry services for businesses employing hardworking Americans in a",
+      "origin": "feed",
+      "discovered_at": "2026-12-04T06:52:28+00:00",
+      "signal": true
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-04T06:52:28+00:00",
+      "mode": "live feed attempt",
+      "added": 12,
+      "revised": 0,
+      "sources": [
+        {
+          "source": "GAO reports",
+          "url": "https://www.gao.gov/rss/reports.xml",
+          "status": "ok",
+          "candidates": 23,
+          "skipped": 2
+        },
+        {
+          "source": "FTC consumer protection",
+          "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
+          "status": "ok",
+          "candidates": 29,
+          "skipped": 1
+        },
+        {
+          "source": "FTC competition",
+          "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
+          "status": "ok",
+          "candidates": 28,
+          "skipped": 2
+        }
+      ]
+    },
     {
       "at": "2026-12-03T07:47:12+00:00",
       "mode": "live feed attempt",
