@@ -1216,6 +1216,35 @@
   ],
   "runs": [
     {
+      "at": "2026-12-05T01:03:54+00:00",
+      "mode": "live feed attempt",
+      "added": 0,
+      "revised": 0,
+      "sources": [
+        {
+          "source": "GAO reports",
+          "url": "https://www.gao.gov/rss/reports.xml",
+          "status": "ok",
+          "candidates": 23,
+          "skipped": 2
+        },
+        {
+          "source": "FTC consumer protection",
+          "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
+          "status": "ok",
+          "candidates": 29,
+          "skipped": 1
+        },
+        {
+          "source": "FTC competition",
+          "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
+          "status": "ok",
+          "candidates": 28,
+          "skipped": 2
+        }
+      ]
+    },
+    {
       "at": "2026-12-04T17:06:39+00:00",
       "mode": "live feed attempt",
       "added": 0,
