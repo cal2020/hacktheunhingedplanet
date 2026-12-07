@@ -1212,9 +1212,50 @@
       "origin": "feed",
       "discovered_at": "2026-12-04T06:52:28+00:00",
       "signal": true
+    },
+    {
+      "id": "AUTO-b7adadbbd05cec3a",
+      "title": "Veterans Community Care Program: Improvements Needed in Monitoring Dental Referrals and Scheduling",
+      "url": "https://www.gao.gov/products/gao-27-108480",
+      "published": "Mon, 07 Dec 2026 07:09:58 -0500",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "What GAO Found Department of Veterans Affairs (VA) policy requires VA health care facilities to monitor providers’ clinical workloads to ensure they can deliver appropriate, high-quality, and timely services. VA monitors the amount of time dental providers spend on certain tasks, but its current method does not include a way to account for the time that dental providers spend reviewing referrals to community care and any requests from community care providers for follow-up care. As a result, VA officials said they are left with inaccurate information on dental providers’ workloads, which is important for understanding VA’s capacity to meet veterans’ needs and allocate resources. Furthermore, among VA health care facilities that scheduled community care dental appointments from 2022 through 2025, almost all failed to meet VA’s 7-day community care scheduling standard. Number and Percentage of VA Facilities That Met VA’s 7-Day Community Care Scheduling Standard for Dental Appointments, 2022—2025 Note: For more details, see fig. 3 in GAO-27-108480. VA officials said they monitor community care scheduling data to identify VA facilities—not types of care—that are performing poorly on it",
+      "origin": "feed",
+      "discovered_at": "2026-12-07T15:41:15+00:00",
+      "signal": true
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-07T15:41:15+00:00",
+      "mode": "live feed attempt",
+      "added": 1,
+      "revised": 0,
+      "sources": [
+        {
+          "source": "GAO reports",
+          "url": "https://www.gao.gov/rss/reports.xml",
+          "status": "ok",
+          "candidates": 23,
+          "skipped": 2
+        },
+        {
+          "source": "FTC consumer protection",
+          "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
+          "status": "ok",
+          "candidates": 29,
+          "skipped": 1
+        },
+        {
+          "source": "FTC competition",
+          "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
+          "status": "ok",
+          "candidates": 28,
+          "skipped": 2
+        }
+      ]
+    },
     {
       "at": "2026-12-07T03:36:22+00:00",
       "mode": "live feed attempt",
