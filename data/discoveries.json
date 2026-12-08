@@ -1224,9 +1224,50 @@
       "origin": "feed",
       "discovered_at": "2026-12-07T15:41:15+00:00",
       "signal": true
+    },
+    {
+      "id": "AUTO-b70292802c025949",
+      "title": "Offshore Oil and Gas: Interior Should Take Action to Better Ensure Oil Spill Preparedness",
+      "url": "https://www.gao.gov/products/gao-27-108438",
+      "published": "Mon, 07 Dec 2026 13:32:33 -0500",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "What GAO Found The U.S. Department of the Interior’s Bureau of Safety and Environmental Enforcement’s (BSEE) Oil Spill Preparedness Division’s regulations for industry oil spill response plans are outdated. This increases the risk that owners or operators will not be prepared to respond to an oil spill. Oil spill response plans describe industry’s readiness to respond to an offshore spill, including planned response actions and an inventory of available oil spill response equipment, such as aircraft, booms, dispersant, and skimmers. However, industry operations have changed significantly since the regulations were published in 1997. To reflect current operations, BSEE began efforts to update its regulations related to oil spill response plan requirements shortly after its creation in 2011, including by initiating two rulemaking processes and publishing additional guidance to industry. As of May 2026, BSEE’s proposed rulemaking to incorporate lessons learned from the 2010 Deepwater Horizon disaster, industry best practices, and current guidance was stalled within Interior. By Interior facilitating the update of its regulations to address industry developments, BSEE could better ensu",
+      "origin": "feed",
+      "discovered_at": "2026-12-08T05:09:41+00:00",
+      "signal": true
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-08T05:09:42+00:00",
+      "mode": "live feed attempt",
+      "added": 1,
+      "revised": 0,
+      "sources": [
+        {
+          "source": "GAO reports",
+          "url": "https://www.gao.gov/rss/reports.xml",
+          "status": "ok",
+          "candidates": 23,
+          "skipped": 2
+        },
+        {
+          "source": "FTC consumer protection",
+          "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
+          "status": "ok",
+          "candidates": 29,
+          "skipped": 1
+        },
+        {
+          "source": "FTC competition",
+          "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
+          "status": "ok",
+          "candidates": 28,
+          "skipped": 2
+        }
+      ]
+    },
     {
       "at": "2026-12-07T15:41:15+00:00",
       "mode": "live feed attempt",
