@@ -1236,9 +1236,86 @@
       "origin": "feed",
       "discovered_at": "2026-12-08T05:09:41+00:00",
       "signal": true
+    },
+    {
+      "id": "AUTO-69ee9fe2fd05cf59",
+      "title": "Center for Audit Excellence: Opportunities Exist for GAO to Improve Cost-Recovery Information",
+      "url": "https://www.gao.gov/products/oig-27-02",
+      "published": "Tue, 08 Dec 2026 10:31:13 -0500",
+      "source": "GAO reports",
+      "category": "Economy",
+      "summary": "What the OIG Found Since fiscal year (FY) 2016, GAO's Center for Audit Excellence has provided training and technical assistance services to federal, state, local, and international accountability organizations in support of its mission to build institutional auditing capacity and promote good governance. Congress authorized the Center to charge fees for its services. The Center's Business Plan also permits it to charge clients for its costs, including an overhead rate to cover indirect costs. From FYs 2020 through 2024, the Center reported that it recovered an average of about 98 percent of costs for services provided. However, the OIG found that the Center's annual cost-recovery information may be incomplete. The Center was unable to provide documentation of key information on its overhead rate—including the establishment of the rate, the cost elements included in the rate, justification for these cost elements, and justification for why the rate has remained constant since FY 2016, despite the Center experiencing changes. Why the OIG Did This Audit As of June 30, 2026, GAO paused signing new client agreements for the Center, but officials said they are considering a modified ope",
+      "origin": "feed",
+      "discovered_at": "2026-12-08T18:44:34+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-bf9192386edcf95c",
+      "title": "Countering Scams: Effects of Federal Staff Reductions Are Unclear, and Prior GAO Recommendations Remain Open",
+      "url": "https://www.gao.gov/products/gao-27-108925",
+      "published": "Tue, 08 Dec 2026 07:19:16 -0500",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "What GAO Found In the first half of 2025, the President issued memorandums and executive orders directing federal agencies to reduce staffing and restrict hiring. The Office of Personnel Management also issued workforce-reduction guidance. These actions affected five selected agencies involved in combating scams: the Consumer Financial Protection Bureau (CFPB), the Federal Bureau of Investigation (FBI), the Federal Reserve Board, the Federal Trade Commission (FTC), and the Financial Crimes Enforcement Network. Between January 1, 2025, and July 1, 2026, these agencies reduced overall staffing levels. In response to other 2025 and 2026 executive orders related to countering fraud and scams, they have also implemented initiatives that seek to counter scams. However, agency officials could not determine the effects of staffing declines and operational changes on their counterscam efforts because scam-related responsibilities are part of broader duties and are not separately tracked. Staffing Levels Decreased at Selected Agencies Responsible for Countering Scams, January 1, 2025, to July 1, 2026 In April 2025, GAO reported that 13 federal agencies engaged in activities to combat scams. ",
+      "origin": "feed",
+      "discovered_at": "2026-12-08T18:44:34+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-02072e7431a570bf",
+      "title": "Program Integrity: How Agencies Distribute and Help Protect Funds for Federally Funded, State-Administered Programs",
+      "url": "https://www.gao.gov/products/gao-27-109362",
+      "published": "Tue, 08 Dec 2026 07:03:05 -0500",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "What GAO Found Funds for 10 of the largest federally funded, state-administered programs flow from the responsible federal government agency to state and local governments or entities. They then subaward funds to public or nonprofit entities responsible for delivering benefits or services to eligible recipients. These 10 programs—supporting health care, social services, food assistance, and disaster response—vary in purpose but generally help support general welfare and community development. Program integrity activities—which encompass fraud risk management, improper payment prevention, payment integrity, and internal control processes—apply to the selected programs pursuant to various laws and regulations. GAO identified a variety of key program integrity activities that federal and state agencies use for the 10 programs, including activities related to (1) monitoring and oversight, (2) data transparency and analytics, (3) fraud risk management and audits, and (4) training. For example, data analytic activities help agencies detect potential fraud. The Department of Agriculture uses data analytics to scan about 250 million transactions per month to identify potential Supplemental",
+      "origin": "feed",
+      "discovered_at": "2026-12-08T18:44:34+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-9f612279ecead6db",
+      "title": "Department of Energy: Actions Needed to Strengthen Clean Energy Project Reviews",
+      "url": "https://www.gao.gov/products/gao-27-109168",
+      "published": "Tue, 08 Dec 2026 07:16:02 -0500",
+      "source": "GAO reports",
+      "category": "Environment",
+      "summary": "What GAO Found The Department of Energy (DOE) established the Office of Clean Energy Demonstrations (OCED) in December 2021, to manage the roughly $27 billion in appropriated funds for demonstration projects. As of May 2025, OCED had committed about $18 billion to 104 projects. Also in May 2025, DOE announced an agency-wide review of financial assistance agreements, including all OCED projects. This process was known as the Portfolio Review Process and concluded with a total of 35 OCED projects—24 projects in May 2025 and 11 projects in October 2025—being terminated by DOE. The terminated projects represented about $6.4 billion in commitments. Timeline of Department of Energy Reviews (DOE) and Terminations of Office of Clean Energy Demonstrations (OCED) Projects DOE did not fully document its assessments or decisions to terminate or maintain OCED projects. For example, available documentation shows that DOE and OCED recommended terminating about two dozen projects in October 2025 which were ultimately not terminated, without any documented rationale for the decisions. GAO found the lack of documentation was due, in part, to DOE having limited guidance in place for performing review",
+      "origin": "feed",
+      "discovered_at": "2026-12-08T18:44:34+00:00",
+      "signal": true
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-08T18:44:35+00:00",
+      "mode": "live feed attempt",
+      "added": 4,
+      "revised": 0,
+      "sources": [
+        {
+          "source": "GAO reports",
+          "url": "https://www.gao.gov/rss/reports.xml",
+          "status": "ok",
+          "candidates": 23,
+          "skipped": 2
+        },
+        {
+          "source": "FTC consumer protection",
+          "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
+          "status": "ok",
+          "candidates": 29,
+          "skipped": 1
+        },
+        {
+          "source": "FTC competition",
+          "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
+          "status": "ok",
+          "candidates": 28,
+          "skipped": 2
+        }
+      ]
+    },
     {
       "at": "2026-12-08T05:09:42+00:00",
       "mode": "live feed attempt",
