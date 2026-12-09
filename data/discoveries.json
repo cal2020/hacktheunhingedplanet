@@ -1284,9 +1284,98 @@
       "origin": "feed",
       "discovered_at": "2026-12-08T18:44:34+00:00",
       "signal": true
+    },
+    {
+      "id": "AUTO-3b142bcf09ddc657",
+      "title": "Army Corps of Engineers: Actions Needed to Improve the Consistency and Transparency of Port Funding Decisions",
+      "url": "https://www.gao.gov/products/gao-27-108620",
+      "published": "Wed, 09 Dec 2026 07:16:24 -0500",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "What GAO Found The federal government collects a tax on commercial cargo imports handled at specified U.S. maritime ports to, among other things, help cover the costs of maintaining federal harbors and navigational channels. Some large ports (referred to as donor ports) generate significantly more of such tax revenues than the U.S. Army Corps of Engineers (Corps) provides back for maintaining their harbors and channels. Congress has appropriated funding for these donor ports, as well as for ports that handle large volumes of energy commodities (referred to as energy transfer ports). The Corps is responsible for providing this funding to these ports. From fiscal year (FY) 2016 through FY 2026, the Corps provided about $1.3 billion in funding to donor and energy transfer ports. Funding surges in FY 2024 and FY 2026 were enabled, in part, by a new funding source in the Water Resources Development Act of 2020. Donor and Energy Transfer Port Funding, Fiscal Years 2016–2026 GAO found that in FY 2025 and FY 2026, the Corps did not use a consistent process to identify and fund eligible ports. Specifically, the Corps used data from one time frame to determine eligibility, and data from anot",
+      "origin": "feed",
+      "discovered_at": "2026-12-09T21:20:21+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-c38074dac94af929",
+      "title": "Tobacco Products: FDA Oversight of E-Cigarettes Is Evolving as It Works to Overcome Challenges",
+      "url": "https://www.gao.gov/products/gao-27-108105",
+      "published": "Wed, 09 Dec 2026 06:51:24 -0500",
+      "source": "GAO reports",
+      "category": "Health",
+      "summary": "What GAO Found The Food and Drug Administration (FDA) must authorize e-cigarettes before they can be marketed and can take enforcement action against unauthorized products. FDA enforcement occurs at multiple points in the supply chain. From fiscal years 2019 through 2025, FDA made process changes for reviewing imports entering the U.S. Specifically, it generally increased reviews of unauthorized e-cigarettes, largely from China, that had youth-appealing flavors, such as fruit. (See figure.) As a result, while FDA had automatically allowed 90 percent of such products into the country in fiscal year 2019, by fiscal year 2025, it refused nearly 67 percent of them. Youth-Appealing E-cigarettes Identified by FDA’s Investigations FDA also inspects retail shops—such as gas stations and tobacco shops—that sell e-cigarettes. In the period GAO reviewed, 76 percent of FDA’s inspections used an undercover buyer to identify retailers selling tobacco products, including e-cigarettes, to minors. To a lesser extent, the agency conducted inspections to identify whether retailers were selling unauthorized e-cigarettes. This second type of inspection was generally conducted as limited, coordinated bl",
+      "origin": "feed",
+      "discovered_at": "2026-12-09T21:20:21+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-8aee8e016a5498c6",
+      "title": "Office of National Drug Control Policy: Staffing Levels, Workforce Composition, and Gaps in the 2026 Strategy",
+      "url": "https://www.gao.gov/products/gao-27-109271",
+      "published": "Wed, 09 Dec 2026 07:25:47 -0500",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "What GAO Found Since 2021, ONDCP staffing levels have remained relatively stable, except for declines around presidential transitions. Staffing levels for both transitions steadily recovered— by the end of June 2022 for the Biden administration and the end of June 2026 for the second Trump administration. ONDCP consistently operated below its authorized staffing levels which ranged from 67 full-time-equivalent positions in fiscal years (FYs) 2021 and 2022 to 74 in FYs 2023 through 2026. Actual staffing ranged from 62 percent of the authorized level in the third quarter of FY 2025 to 90 percent in the first quarter of FY 2021. According to ONDCP officials, ONDCP faces the same staffing and recruitment issues as other federal agencies including retirements and staff leaving for other agencies or the private sector, and a lengthy federal recruitment timeline to backfill departing staff. In addition, changes in administration lead to natural attrition as do opportunities that arise from the midterm elections, such as work on campaigns. ONDCP increased its reliance on political appointees to fill vacancies. For example, the share of ONDCP career civil servants, which includes general sc",
+      "origin": "feed",
+      "discovered_at": "2026-12-09T21:20:21+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-54d84f994c124cfe",
+      "title": "Air Force Readiness: Action Needed to Effectively Implement Mission Ready Airmen Concept",
+      "url": "https://www.gao.gov/products/gao-27-108919",
+      "published": "Wed, 09 Dec 2026 07:12:41 -0500",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "What GAO Found The Air Force instituted several efforts to update how it prepares its forces for deployment with the aim of developing smaller agile teams and improving unit readiness to operate in contested and austere environments. These efforts include new processes to organize, deploy, and train forces. In 2023, the Air Force established the Multi-Capable Airmen (MCA) training and education framework to train personnel in expeditionary skills to support its operational changes. Shortly after, in 2024, Air Force public affairs introduced the Mission Ready Airmen (MRA) concept, which it considered a cultural shift from deploying traditional, large forces of specialized teams to smaller, multidisciplinary teams able to operate with limited resources. Personnel Conducting Cross-Functional Tasks During Training Related to the Mission Ready Airmen Concept GAO found that Air Force officials had limited information about MRA and its implementation. For example, officials told GAO the MRA concept replaced MCA, but the Air Force has not rescinded the order that implemented MCA. Additionally, Air Force documents describe some activities as MRA during exercises and training events, but the",
+      "origin": "feed",
+      "discovered_at": "2026-12-09T21:20:21+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-2fe8c66e74ac6547",
+      "title": "Overseas Property: State’s Reuse and Disposal of USAID Spaces Reduced Some Costs and Resulted in Others",
+      "url": "https://www.gao.gov/products/gao-27-108716",
+      "published": "Wed, 09 Dec 2026 07:03:53 -0500",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "What GAO Found As USAID vacated offices and warehouses around the world, the Department of State utilized its guidance to determine whether to reuse or dispose of these properties. State’s Bureau of Overseas Buildings Operations, which manages all U.S. government diplomatic real property overseas, worked with overseas posts to evaluate the vacated buildings using criteria outlined in State’s guidance. State retained roughly half (16 of 29) of the standalone USAID-vacated offices and warehouses and either disposed of or plans to dispose of the rest. USAID also vacated some functional space on embassy compounds. Post officials said that they took steps to reuse these spaces, although some vacancies remain. Vacant Office Space in Former USAID Building at Embassy Nairobi State used its standard housing procedures to adjust housing pools after USAID withdrew from posts. Posts evaluated their needs and used State guidance to make decisions about excess residential properties, considering factors such as location, lease cost, landlord performance, and structural condition. Over half (762 of 1347) of USAID’s residential leases were retained and reassigned to staff from other agencies, and ",
+      "origin": "feed",
+      "discovered_at": "2026-12-09T21:20:21+00:00",
+      "signal": true
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-09T21:20:21+00:00",
+      "mode": "live feed attempt",
+      "added": 5,
+      "revised": 0,
+      "sources": [
+        {
+          "source": "GAO reports",
+          "url": "https://www.gao.gov/rss/reports.xml",
+          "status": "ok",
+          "candidates": 22,
+          "skipped": 3
+        },
+        {
+          "source": "FTC consumer protection",
+          "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
+          "status": "ok",
+          "candidates": 29,
+          "skipped": 1
+        },
+        {
+          "source": "FTC competition",
+          "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
+          "status": "ok",
+          "candidates": 28,
+          "skipped": 2
+        }
+      ]
+    },
     {
       "at": "2026-12-09T04:52:41+00:00",
       "mode": "live feed attempt",
