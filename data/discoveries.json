@@ -1344,9 +1344,62 @@
       "origin": "feed",
       "discovered_at": "2026-12-09T21:20:21+00:00",
       "signal": true
+    },
+    {
+      "id": "AUTO-0103a71f96e28d66",
+      "title": "Veterans Health Administration: Action Needed to Address Longstanding Management Challenges and Ensure Effective Oversight",
+      "url": "https://www.gao.gov/products/gao-27-109577",
+      "published": "Wed, 09 Dec 2026 16:06:47 -0500",
+      "source": "GAO reports",
+      "category": "Health",
+      "summary": "What GAO Found In December 2025, the Department of Veterans Affairs (VA) announced a major restructuring of various levels of the Veterans Health Administration (VHA), known as the Restructure for Impact and Sustainability Effort. This effort included consolidating the regional networks that oversee VHA medical facilities from 18 to five. VA stated that the VHA restructuring effort seeks, in part, to ensure consistent application of agency policies across all VHA medical facilities. To achieve its intended outcomes, it is important that VHA establish clear oversight roles and responsibilities to ensure effective oversight at all levels of the organization. GAO’s prior work identified some deficiencies in this area, such as VHA’s limited ability to identify issues that may go beyond an individual facility. Implementing GAO’s recommendations will help strengthen VHA’s oversight and accountability and help ensure veterans receive quality care. For example: Systemwide oversight. In November 2024, GAO found that the committee VHA established to guide its oversight functions did not review relevant oversight findings and did not provide recommendations for potential system-wide improveme",
+      "origin": "feed",
+      "discovered_at": "2026-12-10T10:30:05+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-226ce1169b92794b",
+      "title": "FTC Order Will Help Preserve Competition in Markets for Retina Specialists",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-will-help-preserve-competition-markets-retina-specialists",
+      "published": "Wed, 09 Dec 2026 07:00:00 -0500",
+      "source": "FTC competition",
+      "category": "Economy",
+      "summary": "The Federal Trade Commission has accepted a proposed order that preserves competition in the market for retina specialist services and resolves allegations that Cencora Inc.’s proposed $1.1 billion acquisition of EyeSouth Holdings Ultimate Topco LLC’s retina specialist business would harm competition. The merger combines the retina specialists of EyeSouth with Cencora’s Retina Consultants of America (RCA), a leading provider of retina specialist services in the United States. Under the proposed order, Cencora will be prohibited from acquiring EyeSouth’s retina specialist businesses in the Miami and Houston metropolitan areas. The proposed order also ensures that the FTC can monitor Cencora’s serial acquisitions, and, if needed, intervene. Under the proposed order, Cencora must notify the FTC, and, in some cases, receive FTC approval before acquiring additional retina specialist practices in Miami and Houston, as well as other areas where RCA has a significant presence. In the complaint , the FTC alleged that the transaction would reduce competition for retina specialist services in the Miami and Houston metropolitan areas, where RCA and EyeSouth are two of the biggest retina specia",
+      "origin": "feed",
+      "discovered_at": "2026-12-10T10:30:05+00:00",
+      "signal": true
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-10T10:30:05+00:00",
+      "mode": "live feed attempt",
+      "added": 2,
+      "revised": 0,
+      "sources": [
+        {
+          "source": "GAO reports",
+          "url": "https://www.gao.gov/rss/reports.xml",
+          "status": "ok",
+          "candidates": 22,
+          "skipped": 3
+        },
+        {
+          "source": "FTC consumer protection",
+          "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
+          "status": "ok",
+          "candidates": 29,
+          "skipped": 1
+        },
+        {
+          "source": "FTC competition",
+          "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
+          "status": "ok",
+          "candidates": 28,
+          "skipped": 2
+        }
+      ]
+    },
     {
       "at": "2026-12-09T21:20:21+00:00",
       "mode": "live feed attempt",
