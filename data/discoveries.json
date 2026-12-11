@@ -1428,9 +1428,74 @@
       "origin": "feed",
       "discovered_at": "2026-12-11T05:58:28+00:00",
       "signal": true
+    },
+    {
+      "id": "AUTO-745854abff9e8881",
+      "title": "High Intensity Drug Trafficking Areas: Program Produces Positive Outcomes but Would Benefit from a Fraud Risk Assessment",
+      "url": "https://www.gao.gov/products/gao-27-108972",
+      "published": "Fri, 11 Dec 2026 07:28:44 -0500",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "What GAO Found The High Intensity Drug Trafficking Areas (HIDTA) Program, administered by the Office of National Drug Control Policy (ONDCP), funds joint initiatives of federal, tribal, state, local, and territorial agencies to address regional drug trafficking threats. Each of the 33 HIDTAs assesses the threat in its area, designs initiatives to address the threat, proposes funding needed to carry out the initiatives, and trains and supports law enforcement personnel to better carry out their mission. According to ONDCP data, the HIDTA Program generally produced consistent, positive outcomes from 2021 through 2025. ONDCP collects data to assist in assessing the performance of each HIDTA. The data show HIDTAs implemented between 889 and 1,004 initiatives annually during this period, while annual funding ranged from about $288 million to over $295 million. In addition, the reported combined value of the illegal drugs seized and the cash and assets taken from traffickers equated to a reported return on investment of $82.77 during 2025, for example. Office of National Drug Control Policy’s (ONDCP) High Intensity Drug Trafficking Areas (HIDTA) Program Select Performance Outcomes in 202",
+      "origin": "feed",
+      "discovered_at": "2026-12-11T23:43:40+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-f77693099effd746",
+      "title": "Army Corps of Engineers: Congressional Action Needed to Improve Climate Resilience of Federally Funded Flood Risk Management Infrastructure",
+      "url": "https://www.gao.gov/products/gao-27-107635",
+      "published": "Fri, 11 Dec 2026 07:01:31 -0500",
+      "source": "GAO reports",
+      "category": "Environment",
+      "summary": "What GAO Found Most federally funded flood risk management infrastructure—like levees and dams—is operated by nonfederal sponsors, such as local governments. The U.S. Army Corps of Engineers does not know the extent to which this infrastructure is vulnerable to changes in the climate. The Corps inspects this infrastructure to ensure that nonfederal sponsors perform maintenance in accordance with project manuals. If the Corps determines that the infrastructure is in good condition, it is generally eligible for the Corps disaster assistance program, creating a federal fiscal exposure. These Corps inspections do not consider the effects of changes in the climate, such as rising sea levels, that could worsen the federal fiscal exposure. Breached Levee in Iowa In the past, the Corps had taken some steps to enhance the climate resilience of federally funded flood risk management infrastructure owned and operated by the agency. Since January 2025, however, the Corps has not taken steps to enhance the climate resilience of such infrastructure operated and maintained by the Corps or by nonfederal sponsors and has no plans to do so going forward. In March 2025, the Department of Defense dire",
+      "origin": "feed",
+      "discovered_at": "2026-12-11T23:43:40+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-379afa802d5166bd",
+      "title": "Financial Audit: Consumer Financial Protection Bureau's FY 2026 and FY 2025 Financial Statements",
+      "url": "https://www.gao.gov/products/gao-27-109112",
+      "published": "Fri, 11 Dec 2026 07:04:55 -0500",
+      "source": "GAO reports",
+      "category": "Economy",
+      "summary": "What GAO Found GAO found: (1) the Consumer Financial Protection Bureau's (CFPB) financial statements as of and for the fiscal years ended September 30, 2026, and 2025, are presented fairly, in all material respects, in accordance with U.S. generally accepted accounting principles; (2) although internal controls could be improved, CFPB maintained, in all material respects, effective internal control over financial reporting as of September 30, 2026; and (3) no reportable noncompliance for fiscal year 2026 with provisions of applicable laws, regulations, contracts, and grant agreements GAO tested. In commenting on a draft of this report, CFPB stated that the agency was pleased GAO rendered an unmodified audit opinion on its fiscal year 2026 financial statements and on its internal control over financial reporting. Regarding the reported significant deficiency, CFPB disagreed that the issue rises to the level of a significant deficiency and provided additional context related to the issue. Nevertheless, CFPB recognizes the importance of properly accounting for complex transactions and has taken steps to address the issue and further strengthen its financial reporting procedures. Why G",
+      "origin": "feed",
+      "discovered_at": "2026-12-11T23:43:40+00:00",
+      "signal": true
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-11T23:43:41+00:00",
+      "mode": "live feed attempt",
+      "added": 3,
+      "revised": 0,
+      "sources": [
+        {
+          "source": "GAO reports",
+          "url": "https://www.gao.gov/rss/reports.xml",
+          "status": "ok",
+          "candidates": 22,
+          "skipped": 3
+        },
+        {
+          "source": "FTC consumer protection",
+          "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
+          "status": "ok",
+          "candidates": 29,
+          "skipped": 1
+        },
+        {
+          "source": "FTC competition",
+          "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
+          "status": "ok",
+          "candidates": 28,
+          "skipped": 2
+        }
+      ]
+    },
     {
       "at": "2026-12-11T05:58:28+00:00",
       "mode": "live feed attempt",
