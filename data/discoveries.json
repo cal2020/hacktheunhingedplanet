@@ -1368,9 +1368,98 @@
       "origin": "feed",
       "discovered_at": "2026-12-10T10:30:05+00:00",
       "signal": true
+    },
+    {
+      "id": "AUTO-614af6ce90f0e1fa",
+      "title": "Southern Border Security: DOD Should Complete Planning and Evaluate Effectiveness of Expanded Military Operations",
+      "url": "https://www.gao.gov/products/gao-27-109472",
+      "published": "Thu, 10 Dec 2026 07:20:48 -0500",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "What GAO Found The Department of Defense’s (DOD) draft concept plan describes objectives and operational tasks associated with its support to the southern border. However, GAO found that DOD has not: defined how it will measure progress toward any of its objectives; defined how it will measure progress toward operational tasks; and determined future requirements for personnel, equipment, and locations for border operations. Without this planning, DOD will struggle to assess its progress and make informed decisions for future resourcing of border operations. DOD also expanded the type of activities the military conducts at the border but has not assessed the effectiveness of those activities. For example, DOD approved additional detection and monitoring activities, allowing for greater ability to patrol and accompany Department of Homeland Security (DHS) personnel. Additionally, DOD established National Defense Areas—areas on the border that are extensions of military installations—it determined could allow service members to detain trespassers and use counter-drone capabilities. While illegal border crossings have declined, DOD has not determined how its new and expanded activities",
+      "origin": "feed",
+      "discovered_at": "2026-12-11T05:58:28+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-569c67861957f1d0",
+      "title": "Microplastics: Research on Environmental and Health Effects Faces Foundational Challenges",
+      "url": "https://www.gao.gov/products/gao-27-109010",
+      "published": "Thu, 10 Dec 2026 06:57:17 -0500",
+      "source": "GAO reports",
+      "category": "Health",
+      "summary": "What GAO Found Microplastics are plastic particles smaller than 5 millimeters (the size of a pencil eraser). Most microplastics result from the gradual breakdown of larger plastics, and these particles may never fully decompose. Scientists have found microplastics in air, soil, and water, as well as in the tissues of humans (see fig.), animals, and plants around the globe. Where Microplastics Have Been Found in the Human Body While scientists have found microplastics in a wide range of environments, experts told GAO that it is challenging to definitively determine the risks they pose to human health and the environment. According to experts, there is not a sufficient grounding in methods and basic science to make such research replicable and reliable. This is in part due to the lack of foundational research, which includes research to develop standardized definitions, methods, and test materials. In addition, many experiments do not accurately simulate realistic microplastic exposure scenarios. Furthermore, large quantities of studies are being published, most of which are of questionable quality and replicability, according to experts, which makes it challenging for researchers to",
+      "origin": "feed",
+      "discovered_at": "2026-12-11T05:58:28+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-731535823a2ea6f8",
+      "title": "National Science Foundation: Research Infrastructure Projects Remain Within Budget but Some Face Delays",
+      "url": "https://www.gao.gov/products/gao-27-108862",
+      "published": "Thu, 10 Dec 2026 07:26:03 -0500",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "What GAO Found The National Science Foundation (NSF) funds 19 research infrastructure projects through its Major Research Equipment and Facilities Construction (MREFC) and Research and Related Activities accounts, as of July 2026. This includes 11 major projects ($100 million or more) and eight midscale projects ($20 million to $100 million) at various stages of design and construction or implementation. NSF also funds the Antarctic Infrastructure Recapitalization program from its MREFC account as a separate portfolio of investments. While NSF’s major and midscale projects remained within their authorized total costs over the past year, several have been delayed or changed scope. As of July 2026, three of the six major projects in construction reported delays. For example, remaining construction activities for the Vera C. Rubin Observatory, which already transitioned to operations, have slipped by 11 months since July 2025. Additionally, as of July 2026, delivery dates for the three Regional Class Research Vessels shifted by 8, 10, and 11 months, respectively. Among delayed midscale projects, limited funding and other fiscal year 2025 challenges led NSF to implement no-cost extensi",
+      "origin": "feed",
+      "discovered_at": "2026-12-11T05:58:28+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-ceacc198be1dd38b",
+      "title": "Decennial Census: Further Testing Needed Before Using Mail Carriers to Count Households",
+      "url": "https://www.gao.gov/products/gao-27-109166",
+      "published": "Thu, 10 Dec 2026 07:14:16 -0500",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "What GAO Found The U.S. Census Bureau plans to use the 2026 Census Test—conducted at two test sites in Spartanburg, South Carolina and Huntsville, Alabama—to assess the viability of potential changes to the 2030 Census. The test focused on including, for the first time, the use of mail carriers as enumerators to help count households that do not respond to Census questionnaires. Fieldwork for the 2026 Test provided some insights that can help inform future testing. For example, it revealed that the shipment of enumeration devices was successful, but the devices were challenging for enumerators to use. However, the 2026 Test overall provides limited evidence for the Bureau to decide whether to use mail carriers as enumerators, because it was performed under conditions that are not representative of an actual census. For example, the Bureau did not attempt to enumerate—or count—the entire population of the test sites and did not have a completion goal for the test. As shown in the figure below, over half of households at the test sites were not counted at the end of the test. Final Status of 2026 Census Test Cases The Bureau did not allow enumerators to use back-up methods for collec",
+      "origin": "feed",
+      "discovered_at": "2026-12-11T05:58:28+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-01a2e0ff684fa2db",
+      "title": "FTC, States Take Action Against Rocket Money Over Deceptive Savings Claims and Hard-to-Cancel Subscriptions",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-take-action-against-rocket-money-over-deceptive-savings-claims-hard-cancel-subscriptions",
+      "published": "Thu, 10 Dec 2026 07:00:00 -0500",
+      "source": "FTC consumer protection",
+      "category": "Governance",
+      "summary": "The Federal Trade Commission, joined by Florida, Maryland, North Carolina, Pennsylvania and Utah, is taking action against Rocket Money over trapping consumers in an unwanted and hard-to-cancel subscription and also making deceptive claims that its personal finance and subscription management app saved consumers money. “Subscription and negative-option features can benefit firms and consumers alike by simplifying renewals and streamlining payments,” said Christopher Mufarrige, Director of the FTC’s Bureau of Consumer Protection. “Those benefits, however, depend on firms clearly disclosing all material terms and getting consumers’ informed consent before charging them and ensuring that cancellation is straightforward. When firms disregard these basic obligations, they deprive consumers of informed choice, undermine consumer autonomy and distort competition. Today’s action reaffirms the Commission’s commitment to protecting consumer choice and promoting competition in digital markets and subscription services.” According to complaint, Maryland-based fintech app Rocket Money advertised that its personal finance app saved users on average over $700 per year, but the company’s own data ",
+      "origin": "feed",
+      "discovered_at": "2026-12-11T05:58:28+00:00",
+      "signal": true
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-11T05:58:28+00:00",
+      "mode": "live feed attempt",
+      "added": 5,
+      "revised": 0,
+      "sources": [
+        {
+          "source": "GAO reports",
+          "url": "https://www.gao.gov/rss/reports.xml",
+          "status": "ok",
+          "candidates": 24,
+          "skipped": 1
+        },
+        {
+          "source": "FTC consumer protection",
+          "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
+          "status": "ok",
+          "candidates": 29,
+          "skipped": 1
+        },
+        {
+          "source": "FTC competition",
+          "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
+          "status": "ok",
+          "candidates": 28,
+          "skipped": 2
+        }
+      ]
+    },
     {
       "at": "2026-12-10T10:30:05+00:00",
       "mode": "live feed attempt",
