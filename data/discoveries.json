@@ -1464,9 +1464,62 @@
       "origin": "feed",
       "discovered_at": "2026-12-11T23:43:40+00:00",
       "signal": true
+    },
+    {
+      "id": "AUTO-538f0f43f576a26b",
+      "title": "U.S. Postal Service: Better Community Engagement Could Reduce Frustration in Light of Rare Changes to ZIP Codes",
+      "url": "https://www.gao.gov/products/gao-27-108922",
+      "published": "Mon, 14 Dec 2026 07:01:21 -0500",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "What GAO Found The U.S. Postal Service (USPS) has a process to consider requests from communities to change ZIP Code boundaries. Communities cited multiple factors motivating such requests. These include challenges resulting from: (1) ZIP Codes not aligning with municipal boundaries, (2) third-party uses of ZIP Codes to organize data and make business decisions, and (3) issues with mail delivery. For example, some communities that share a ZIP Code with neighboring communities that they believe have higher risk profiles (e.g., elevated fire risks) are concerned about higher insurance rates, because insurance companies may use ZIP Code-level data when assessing risk. GAO’s review of 49 appeal decisions found USPS denied all but three requests, citing significant costs and operational impacts. USPS maintains ZIP Codes for their intended purpose of supporting mail delivery. Example of Municipal Boundaries Not Aligning with ZIP Code Boundaries The process USPS uses to review such requests has several limitations. Timeliness. USPS’s policy does not direct USPS to notify communities upon receipt of a request, and USPS missed the 60-day deadline outlined in its policy for more than half of",
+      "origin": "feed",
+      "discovered_at": "2026-12-14T14:28:57+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-0330313540c65a05",
+      "title": "Improper Payments and Fraud: USDA Needs to Better Address Risks in Livestock and Crop Programs",
+      "url": "https://www.gao.gov/products/gao-27-108614",
+      "published": "Mon, 14 Dec 2026 06:52:32 -0500",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "What GAO Found The Office of Management and Budget designated the U.S. Department of Agriculture’s (USDA) Livestock Forage Disaster Program (LFP) and federal crop insurance program as high priority for improper payments in recent years. For fiscal year 2025, USDA estimated improper payments of $77 million for LFP (6.41 percent of outlays) and $755 million for the crop insurance program (3.29 percent of outlays). All fraudulent payments are considered improper, but not all improper payments are due to fraud. While USDA program managers are responsible for managing fraud risks, the USDA Office of Inspector General (OIG) investigates potential fraud. For example, in 2020, 26 individuals pleaded guilty for their roles in an approximately $400,000 LFP fraud scheme. In another case in 2024, a producer pleaded guilty to defrauding the crop insurance program that led to a $4 million loss. USDA developed and implemented a process to identify and assess the root causes of improper payments in the LFP. USDA also developed, implemented, and monitored corrective action plans that addressed the identified root causes. While USDA has taken steps to assess the risk of fraud in the LFP, it has not ",
+      "origin": "feed",
+      "discovered_at": "2026-12-14T14:28:57+00:00",
+      "signal": true
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-14T14:28:57+00:00",
+      "mode": "live feed attempt",
+      "added": 2,
+      "revised": 0,
+      "sources": [
+        {
+          "source": "GAO reports",
+          "url": "https://www.gao.gov/rss/reports.xml",
+          "status": "ok",
+          "candidates": 21,
+          "skipped": 4
+        },
+        {
+          "source": "FTC consumer protection",
+          "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
+          "status": "ok",
+          "candidates": 29,
+          "skipped": 1
+        },
+        {
+          "source": "FTC competition",
+          "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
+          "status": "ok",
+          "candidates": 28,
+          "skipped": 2
+        }
+      ]
+    },
     {
       "at": "2026-12-13T23:53:39+00:00",
       "mode": "live feed attempt",
@@ -2283,35 +2336,6 @@
       "at": "2026-11-28T21:48:03+00:00",
       "mode": "live feed attempt",
       "added": 0,
-      "revised": 0,
-      "sources": [
-        {
-          "source": "GAO reports",
-          "url": "https://www.gao.gov/rss/reports.xml",
-          "status": "ok",
-          "candidates": 25,
-          "skipped": 0
-        },
-        {
-          "source": "FTC consumer protection",
-          "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
-          "status": "ok",
-          "candidates": 29,
-          "skipped": 1
-        },
-        {
-          "source": "FTC competition",
-          "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
-          "status": "ok",
-          "candidates": 28,
-          "skipped": 2
-        }
-      ]
-    },
-    {
-      "at": "2026-11-28T13:13:32+00:00",
-      "mode": "live feed attempt",
-      "added": 1,
       "revised": 0,
       "sources": [
         {
