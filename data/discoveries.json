@@ -1500,9 +1500,98 @@
       "origin": "feed",
       "discovered_at": "2026-12-15T12:47:48+00:00",
       "signal": true
+    },
+    {
+      "id": "AUTO-dc739cb3c0e56397",
+      "title": "Engagement Schedules: Opportunities Exist to Improve GAO’s Project Management Practices",
+      "url": "https://www.gao.gov/products/oig-27-03",
+      "published": "Tue, 15 Dec 2026 12:30:51 -0500",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "What the OIG Found GAO issued over 700 engagement-related products in fiscal year (FY) 2024. During the initial stages of an engagement, GAO estimates staff resource allocations and identifies preliminary milestone dates to establish an “original baseline schedule.” GAO adequately estimated the number of staff days required for its engagements. However, the agency missed its baseline schedules at least 75 percent of the time. While GAO maintained change controls over staff day usage, it did not have similar controls for schedule changes. Instead, the agency emphasized keeping schedules updated as part of its iterative planning process. In addition, GAO did not have an agencywide process for considering lessons learned regarding schedule changes. Finally, the agency’s performance metrics did not compare actual schedule results to the baseline schedule. Improved baseline schedules could enhance GAO’s ability to set priorities, allocate resources, and provide more accurate expectations for product delivery to congressional clients and audited agencies. Why the OIG Did This Audit To achieve its mission, GAO conducts audits and reviews of federal agencies’ programs and operations to pro",
+      "origin": "feed",
+      "discovered_at": "2026-12-16T07:02:09+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-61f7ba42e6a40217",
+      "title": "GAOverview: Online Fraud-Promoting Activities",
+      "url": "https://www.gao.gov/products/gao-27-109489",
+      "published": "Tue, 15 Dec 2026 06:53:23 -0500",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "Fraudsters engage in fraud-promoting activities on internet platforms like social media sites and electronic messaging forums. Why This Matters Fraud poses a significant risk to the integrity of federal programs—costing taxpayers hundreds of billions of dollars annually—and erodes public trust in government. Online fraud-promoting activities and materials can amplify the risk of fraud against government programs. Preventing fraud before it happens is more cost-effective than attempting to recover funds after payments have been made. Types of Online Fraud Promotion Online fraud-promoting materials—including videos, posts, messages, documents, or how-to guides—are items shared on the internet to encourage or assist others in committing fraud. Fraudsters may use AI tools to enhance the believability, reach, and quick development of these materials. Online fraud promoters generally fall into three types: braggers, brokers, and enablers, based on our analysis of Department of Justice (DOJ) press releases reporting prosecutions involving online fraud-promoting materials. These categories are not mutually exclusive. Braggers. Braggers commit fraud and boast about it or show off the procee",
+      "origin": "feed",
+      "discovered_at": "2026-12-16T07:02:09+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-e88b16c0f8ea5488",
+      "title": "IRS In-Person Services: Staffing Reductions Limit Availability but Demand Remains",
+      "url": "https://www.gao.gov/products/gao-27-108593",
+      "published": "Tue, 15 Dec 2026 06:59:20 -0500",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "What GAO Found While the Internal Revenue Service (IRS) offers in-person services in several forms, nearly all taxpayers who sought them did so at a Taxpayer Assistance Center (TAC). From fiscal years 2021–2025 most of these taxpayers sought to resolve fraud or identity theft. IRS supplements face-to-face service with virtual alternatives that provide real-time assistance from TAC staff, but usage is low. In-person services cost more than other service categories. In fiscal year 2024, IRS estimated that in-person services cost $173 per contact, compared with $88 per phone call. According to IRS and stakeholders, benefits include increased taxpayer satisfaction and a reduced IRS workload to correct errors later. Staffing gaps limit the availability of appointments and other services. TAC closures. In April 2026, 276 out of 353 TACs were understaffed, and 35 were unstaffed or temporarily closed due to lack of staff. Forty-two were fully staffed. Appointment availability. IRS staff said that high-demand areas frequently do not have appointments available within 60 days of when a taxpayer calls due to insufficient staff to meet demand. Walk-in customer service. The percentage of walk-i",
+      "origin": "feed",
+      "discovered_at": "2026-12-16T07:02:09+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-738bbb98409336a9",
+      "title": "FTC Gives Final Approval to Order Requiring FleetCor to Pay $100 Million for Charging Unauthorized Fees",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-gives-final-approval-order-requiring-fleetcor-pay-100-million-charging-unauthorized-fees",
+      "published": "Tue, 15 Dec 2026 07:00:00 -0500",
+      "source": "FTC consumer protection",
+      "category": "Governance",
+      "summary": "The Federal Trade Commission has finalized an order requiring FleetCor to pay $100 million to settle an administrative action alleging that the company charged its customers, who overwhelmingly are small businesses, undisclosed fees in connection with their use of fuel cards that FleetCor falsely promised businesses would save them money. In a complaint first filed in federal court in 2019 , the FTC alleged that FleetCor Technologies Inc., now known as Corpay Inc., and its CEO Ronald Clarke imposed a broad array of unauthorized fees that its customers never knew about and did not agree to pay, totaling hundreds of millions of dollars and harming tens of thousands of customers. In 2023, a federal district court entered summary judgment for the FTC on all counts, finding that FleetCor had charged its customers hidden or otherwise unauthorized fees and misrepresented the gas savings and fees associated with FleetCor’s fuel cards. The court issued an injunction that permanently prohibits FleetCor from the deceptive practices detailed in the FTC’s complaint. In 2026, a federal appeals court upheld the award of summary judgment against FleerCor on all counts and affirmed the permanent in",
+      "origin": "feed",
+      "discovered_at": "2026-12-16T07:02:09+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-66227075c50ffc9f",
+      "title": "FTC Secures $16 Million Order Against Buy Now, Pay Later Fintech Klarna for Falsely Promising Buyer Protection",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-secures-16-million-order-against-buy-now-pay-later-fintech-klarna-falsely-promising-buyer",
+      "published": "Tue, 15 Dec 2026 07:00:00 -0500",
+      "source": "FTC consumer protection",
+      "category": "Governance",
+      "summary": "Klarna, a major provider of buy now, pay later plans, will pay $16 million to settle Federal Trade Commission allegations that the company deceived consumers by falsely claiming that it provides buyer protection on every purchase and full and fast refunds when sellers fail to deliver. “Buy now, pay later can be an important and useful financing option for consumers but fintech companies are not exempt from the law,” said Christopher Mufarrige, Director of the FTC’s Bureau of Consumer Protection. “Like other fintech providers, buy now, pay later firms must be truthful and not mislead consumers about the products they offer. The FTC is actively scrutinizing the fintech marketplace and will take action when companies use deceptive claims to gain an edge over competitors.” According to the complaint , Klarna told consumers that buyer protection “is always included” and that consumers receive buyer protection “on every purchase,” which it says will protect consumers if something goes wrong with their order. Klarna also promised “full reimbursement when merchants fail to deliver or misrepresent products” and that “consumers never pay for undelivered goods.” The complaint alleged that, in",
+      "origin": "feed",
+      "discovered_at": "2026-12-16T07:02:09+00:00",
+      "signal": true
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-16T07:02:09+00:00",
+      "mode": "live feed attempt",
+      "added": 5,
+      "revised": 0,
+      "sources": [
+        {
+          "source": "GAO reports",
+          "url": "https://www.gao.gov/rss/reports.xml",
+          "status": "ok",
+          "candidates": 21,
+          "skipped": 4
+        },
+        {
+          "source": "FTC consumer protection",
+          "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
+          "status": "ok",
+          "candidates": 29,
+          "skipped": 1
+        },
+        {
+          "source": "FTC competition",
+          "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
+          "status": "ok",
+          "candidates": 28,
+          "skipped": 2
+        }
+      ]
+    },
     {
       "at": "2026-12-15T12:47:48+00:00",
       "mode": "live feed attempt",
@@ -2317,35 +2406,6 @@
     },
     {
       "at": "2026-11-29T13:31:15+00:00",
-      "mode": "live feed attempt",
-      "added": 0,
-      "revised": 0,
-      "sources": [
-        {
-          "source": "GAO reports",
-          "url": "https://www.gao.gov/rss/reports.xml",
-          "status": "ok",
-          "candidates": 25,
-          "skipped": 0
-        },
-        {
-          "source": "FTC consumer protection",
-          "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
-          "status": "ok",
-          "candidates": 29,
-          "skipped": 1
-        },
-        {
-          "source": "FTC competition",
-          "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
-          "status": "ok",
-          "candidates": 28,
-          "skipped": 2
-        }
-      ]
-    },
-    {
-      "at": "2026-11-29T03:06:05+00:00",
       "mode": "live feed attempt",
       "added": 0,
       "revised": 0,
