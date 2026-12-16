@@ -1560,9 +1560,134 @@
       "origin": "feed",
       "discovered_at": "2026-12-16T07:02:09+00:00",
       "signal": true
+    },
+    {
+      "id": "AUTO-e5b8387c7a458cf9",
+      "title": "Foreign Assistance: State Should Establish a Process to Apply Humanitarian Aid Law",
+      "url": "https://www.gao.gov/products/gao-27-108621",
+      "published": "Wed, 16 Dec 2026 07:08:53 -0500",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "What GAO Found State has not established a process to apply Section 620I, and officials have not identified who is responsible for applying the law or defined terms in the statute. DOD officials said they defer to State about applying the law. State officials said they do not have a written process because they consider potential Section 620I violations on a case-by-case basis. Officials added that bureaus with relevant information are generally involved in these considerations but did not identify specific bureaus or their responsibilities. Officials said they have not defined terms because each case is different. However, State has defined similar terms in other statutes it implements. Without a process or documentation of its implementation, how State is applying the law and ensuring each case is consistently assessed to determine whether a country is restricting U.S. aid is unclear. Should State fail to apply the law consistently, the agency risks wasting U.S. taxpayer resources by funding aid that does not reach its intended recipients. According to officials, State has considered applying Section 620I to 12 countries since 1996, as shown in the figure below, but provided mini",
+      "origin": "feed",
+      "discovered_at": "2026-12-16T18:59:16+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-e061dddb767fac55",
+      "title": "Customs and Border Protection: Actions Needed to Better Manage Risks of Vehicle Pursuits",
+      "url": "https://www.gao.gov/products/gao-27-108459",
+      "published": "Wed, 16 Dec 2026 07:17:46 -0500",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "What GAO Found A U.S. Customs and Border Protection (CBP) vehicular pursuit occurs when a CBP officer or agent chases a subject who has failed to yield to a CBP traffic stop or at a port of entry or checkpoint. In addition, CBP vehicular immobilizations (e.g., offensive driving techniques or vehicle immobilization devices) are uses of force that CBP may employ to stop a fleeing subject’s vehicle and may occur during a vehicular pursuit. CBP engaged in over 7,000 vehicular pursuits and over 2,000 immobilizations from fiscal year 2018 through the first quarter of fiscal year 2026. GAO found that CBP policies outline oversight requirements for use of vehicular pursuits and immobilizations, however, CBP has not always implemented these requirements. For example, CBP sub-component field leadership (i.e., Border Patrol sector leadership) are to review all vehicular pursuit reports within their area of responsibility for policy compliance. CBP’s vehicular pursuits policy states that agents must terminate a pursuit after an extended duration without supervisory approval. CBP data show that some agents engaged in lengthy pursuits without supervisor contact. For example, one of these pursuit",
+      "origin": "feed",
+      "discovered_at": "2026-12-16T18:59:16+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-e665758c1f351590",
+      "title": "Juvenile Justice: DOJ Has Limited Authority to Protect Youth in Non-Federal Detention Facilities",
+      "url": "https://www.gao.gov/products/gao-27-108826",
+      "published": "Wed, 16 Dec 2026 07:12:13 -0500",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "What GAO Found The Department of Justice (DOJ) has limited authority to protect youth in juvenile justice facilities which are operated by state, local, tribal, or private entities. Specifically, two DOJ components have some authority related to the safety of youth in facilities. First, within the Office of Justice Programs, the Office of Juvenile Justice and Delinquency Prevention’s authority to protect youth is limited to its administration of the Title II Formula Grants program, which supports state and local juvenile justice efforts. The office monitors states’ compliance with program requirements (e.g., ensuring youth are removed from adult jails). In fiscal year 2025, the office awarded $44 million in funds but reduced grant amounts for 12 of 53 states and U.S. territories due to their noncompliance with requirements, the most states in the previous 5-year period. The office does not oversee juvenile justice facilities directly or monitor conditions of confinement. Compliance with Title II Formula Grants Program Requirements Second, DOJ’s Civil Rights Division may take certain civil enforcement actions related to the safety of youth in juvenile justice facilities when there i",
+      "origin": "feed",
+      "discovered_at": "2026-12-16T18:59:16+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-c82a1d411626de2e",
+      "title": "Federal Law Enforcement: Case Filed and Violation Found Under 2023 Criminal Sexual Acts Law",
+      "url": "https://www.gao.gov/products/gao-27-109353",
+      "published": "Wed, 16 Dec 2026 07:32:32 -0500",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "What GAO Found The Consolidated Appropriations Act, 2022, contains a provision, codified at 18 U.S.C. § 2243(c), making it unlawful for someone, while acting in their capacity as a federal law enforcement officer, to knowingly engage in a sexual act with an individual who is under arrest, under supervision, in detention, or in federal custody. According to a 2022 Department of Justice (DOJ) report, consent is not a defense to a violation of 18 U.S.C. § 2243(c) and therefore federal law enforcement officers are automatically liable if they engage in the prohibited conduct. Generally, DOJ's Civil Rights Division and the 94 U.S. Attorneys' Offices throughout the country prosecute sexual offenses committed by federal law enforcement officers. Based on our analysis of DOJ’s Executive Office for United States Attorney (EOUSA) data, DOJ information and press releases, and review of supporting case file documentation, we identified one case filed before a magistrate judge and EOUSA reported one violation (i.e., criminal conviction) pursuant to 18 U.S.C. § 2243(c) in fiscal year 2026. GAO’s previous reports on this topic found that there were no cases filed and no violations in fiscal years",
+      "origin": "feed",
+      "discovered_at": "2026-12-16T18:59:16+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-28aead7fb0da6b8b",
+      "title": "Security of Taxpayer Information: ICE Needs to Take Immediate Action to Address Inadequate Oversight of Safeguards",
+      "url": "https://www.gao.gov/products/gao-27-108684",
+      "published": "Wed, 16 Dec 2026 07:15:40 -0500",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "What GAO Found U.S. Immigration and Customs Enforcement (ICE), within the Department of Homeland Security (DHS), cannot ensure it is adequately safeguarding taxpayer information. The Department of the Treasury’s Internal Revenue Service (IRS) tax information security guidelines require agencies that receive federal taxpayer information to designate senior officials responsible for safeguarding responsibilities to ensure compliance with agency standards and procedures. Examples of these responsibilities include reporting any data breach incidents to IRS and ensuring training completion by employees and contractors with access to the data. However, officials across multiple ICE offices reported conflicting information about who is responsible for overseeing required safeguards. As of October 2026, no ICE office or official(s), including the Office of the Chief Information Officer, accepted responsibility for ICE’s safeguarding activities or for protecting taxpayer information shared via the memorandum of understanding. ICE officials identified two factors that challenged their ability to implement safeguards. These included limited experience with bulk federal taxpayer information as",
+      "origin": "feed",
+      "discovered_at": "2026-12-16T18:59:16+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-4497b5f7d8323817",
+      "title": "Federal Customer Experience: Leadership Needed to Ensure Government Service Delivery Improvement Act Is Effectively Implemented",
+      "url": "https://www.gao.gov/products/gao-27-108816",
+      "published": "Wed, 16 Dec 2026 07:23:01 -0500",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "What GAO Found Federal agencies deliver a wide range of public services, from providing housing assistance to educating visitors at national parks. The Government Service Delivery Improvement Act of 2025 (GSDIA) was enacted to create leadership and accountability in service delivery and improve customer experience. The Office of Management and Budget (OMB) has made some progress implementing GSDIA. For example, OMB appointed a Federal Lead in 2025 who began to coordinate implementation discussions with agencies in 2026. OMB has existing guidance that relates to service delivery. However, OMB has not provided guidance to implement GSDIA. Specifically, OMB has yet to complete requirements to establish government-wide standards, policies, and guidelines. It also has not used performance information to assess overall implementation. Extent to Which the Office of Management and Budget Implemented Requirements Selected agencies have implemented most GSDIA requirements directed at their agencies, such as appointing an agency lead and internally coordinating service delivery efforts. However, without OMB guidance, service delivery improvement efforts risk not being aligned across governmen",
+      "origin": "feed",
+      "discovered_at": "2026-12-16T18:59:16+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-633f0fca7361ca0f",
+      "title": "Hepatitis B: Trends, Vaccines, and Testing During Pregnancy",
+      "url": "https://www.gao.gov/products/gao-27-109044",
+      "published": "Wed, 16 Dec 2026 07:28:09 -0500",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "What GAO Found Since 1980, the Department of Health and Human Services (HHS) has set a goal of reducing the rate of acute hepatitis B. Centers for Disease Control and Prevention (CDC) data show the rate of newly reported acute cases per 100,000 people has decreased since the mid-1980s and has remained generally low—most recently, 0.7 cases per 100,000 in 2023. However, that remains above HHS’s goal of decreasing the rate to 0.1 cases for every 100,000 by 2030. In addition, newly reported chronic case rates have risen in recent years to 5.2 per 100,000 in 2023. Some U.S. population groups are disproportionately affected by hepatitis B, including the Asian and Pacific Islander populations and those born outside the U.S. Newly Reported Cases of Acute and Chronic Hepatitis B per 100,000 People of All Ages The best way to prevent hepatitis B is by getting vaccinated, according to CDC. Each year, CDC publishes a vaccine schedule with recommendations for children. In 1982, in response to increasing numbers of acute hepatitis B cases, CDC issued its first recommendation to vaccinate high-risk infants. In 1991, the agency began recommending a birth dose of the hepatitis B vaccine for all in",
+      "origin": "feed",
+      "discovered_at": "2026-12-16T18:59:16+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-70397dbb36c5089c",
+      "title": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+      "published": "Wed, 16 Dec 2026 07:00:00 -0500",
+      "source": "FTC consumer protection",
+      "category": "Governance",
+      "summary": "Google will pay a record $1 billion to settle Federal Trade Commission charges that the company turned its super intelligence-powered Gemini chatbot and search services on by default without clearly notifying or obtaining the parents’ consent—despite promises that parents could control their children’s access. “Google pushed its new and highly sensitive SI-powered chatbot onto children without obtaining their parents’ consent and then embedded an SI-feature into Google search without giving parents the option to use search free from SI,” said Christopher Mufarrige, Director of the FTC’s Bureau of Consumer Protection. “Parents, not technology companies, get to decide when and how their children interact with powerful new technologies. Today’s historic settlement highlights the high price companies will pay when they try to take control away from parents about their children’s online interactions.” The FTC alleges that Google deceptively and unfairly integrated Gemini-powered chatbot features into Google Search for children without giving parents the ability to turn the SI feature off. The $1 billion penalty is the largest amount ever obtained for a violation of the Children’s Online",
+      "origin": "feed",
+      "discovered_at": "2026-12-16T18:59:17+00:00",
+      "signal": true
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-16T18:59:17+00:00",
+      "mode": "live feed attempt",
+      "added": 8,
+      "revised": 0,
+      "sources": [
+        {
+          "source": "GAO reports",
+          "url": "https://www.gao.gov/rss/reports.xml",
+          "status": "ok",
+          "candidates": 20,
+          "skipped": 5
+        },
+        {
+          "source": "FTC consumer protection",
+          "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
+          "status": "ok",
+          "candidates": 29,
+          "skipped": 1
+        },
+        {
+          "source": "FTC competition",
+          "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
+          "status": "ok",
+          "candidates": 28,
+          "skipped": 2
+        }
+      ]
+    },
     {
       "at": "2026-12-16T07:02:09+00:00",
       "mode": "live feed attempt",
@@ -2377,35 +2502,6 @@
     },
     {
       "at": "2026-11-29T21:50:28+00:00",
-      "mode": "live feed attempt",
-      "added": 0,
-      "revised": 0,
-      "sources": [
-        {
-          "source": "GAO reports",
-          "url": "https://www.gao.gov/rss/reports.xml",
-          "status": "ok",
-          "candidates": 25,
-          "skipped": 0
-        },
-        {
-          "source": "FTC consumer protection",
-          "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
-          "status": "ok",
-          "candidates": 29,
-          "skipped": 1
-        },
-        {
-          "source": "FTC competition",
-          "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
-          "status": "ok",
-          "candidates": 28,
-          "skipped": 2
-        }
-      ]
-    },
-    {
-      "at": "2026-11-29T13:31:15+00:00",
       "mode": "live feed attempt",
       "added": 0,
       "revised": 0,
