@@ -1656,9 +1656,86 @@
       "origin": "feed",
       "discovered_at": "2026-12-16T18:59:17+00:00",
       "signal": true
+    },
+    {
+      "id": "AUTO-b4f764acbdf5b7f5",
+      "title": "Economic Development Administration: Rural Grantees Reported Benefits but Housing Challenges Affected Some Projects",
+      "url": "https://www.gao.gov/products/gao-27-108600",
+      "published": "Thu, 17 Dec 2026 07:27:25 -0500",
+      "source": "GAO reports",
+      "category": "Economy",
+      "summary": "What GAO Found In fiscal years 2019 and 2024, grantees in rural counties received a smaller share of total Economic Development Administration (EDA) grant dollars than those in urban counties but more grant dollars per resident from selected grant programs. EDA awarded over $630 million in grants in fiscal year 2019 and over $1 billion in fiscal year 2024. In both years, most counties in the U.S. had no EDA grantees, and most Tribes received no grants. In each year, grantees in rural counties received about 30 percent of total EDA grant dollars, compared with about 60 percent for grantees in urban counties. However, rural counties received around 15 to 17 times as many grant dollars per resident from the selected programs GAO reviewed. Among rural counties, less populated and more remote counties received more grant dollars per resident in both years. Grantees GAO spoke with reported benefits from projects that received EDA grants in their rural communities, although the effects of these projects are difficult to isolate from other factors. In the selected distressed rural areas that GAO visited, 23 of 39 projects reviewed supported local entrepreneurship, businesses, or industries",
+      "origin": "feed",
+      "discovered_at": "2026-12-17T16:41:24+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-7522a78555ccaa8e",
+      "title": "Military Officer Performance: Actions Needed to Strengthen Reserve and Guard Evaluation Processes",
+      "url": "https://www.gao.gov/products/gao-27-108424",
+      "published": "Thu, 17 Dec 2026 07:31:52 -0500",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "What GAO Found The military services have developed and implemented service-specific systems and processes for evaluating and documenting officer performance. These systems and processes are similar for active and reserve component officer performance evaluations, with minor variations in the timing of the ratings across services and among components. Military service guidance indicates that an officer evaluation should be an accurate and timely summary of performance. However, GAO’s analysis showed that finalizing performance evaluations for Army and Marine Corps reserve officers takes longer than for their active duty counterparts. Further, administrative mistakes—such as missing enclosures or incomplete entries—require additional time for correction and review. By setting targeted time frames to finalize all officer evaluations that are based on a determination of the time needed to finalize them, whether with or without administrative mistakes, the military services can better ensure they provide timely feedback to active and reserve component officers. Reserve and guard officers have mixed views on the fairness of the performance evaluation process but generally consider their",
+      "origin": "feed",
+      "discovered_at": "2026-12-17T16:41:24+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-26356c294ab1ea43",
+      "title": "Air Traffic Management: FAA Has Yet to Address Safety and Efficiency Concerns Related to Severe Weather and Changing Conditions",
+      "url": "https://www.gao.gov/products/gao-27-107761",
+      "published": "Thu, 17 Dec 2026 07:19:13 -0500",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "What GAO Found The Federal Aviation Administration (FAA) has a Plan-Execute-Review-Train-Improve (PERTI) process to help airlines prepare for and respond to changing conditions, such as severe weather. Aviation stakeholders said that the PERTI process is generally helpful but identified several problem areas that affected their ability to adjust to changing conditions and minimize flight cancellations and delays. For example, many stakeholders said that the “Review” part of PERTI was not thorough enough to address recurring issues and a few stakeholders said that there were no clear efforts underway to improve PERTI. FAA officials said that the PERTI process itself is a continuous improvement process, but FAA has not embraced performance management practices that lead to continuous improvement. For example, FAA has not developed goals and measures for PERTI that would enable them to assess its effectiveness. By adopting these practices, FAA would be better positioned to determine the extent to which PERTI is advancing in assisting airlines and minimizing flight delays and cancellations. Weather Radar Screen as Aircraft Travels Through a Thunderstorm Aviation meteorologists from the",
+      "origin": "feed",
+      "discovered_at": "2026-12-17T16:41:24+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-e4867576fdd3be06",
+      "title": "FTC Announces Claims Process for Companies Harmed by accessiBe’s Deceptive Promises About its Automated Web Accessibility Tool",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-announces-claims-process-companies-harmed-accessibes-deceptive-promises-about-its-automated-web",
+      "published": "Thu, 17 Dec 2026 07:00:00 -0500",
+      "source": "FTC consumer protection",
+      "category": "Technology",
+      "summary": "The Federal Trade Commission is notifying businesses who may be eligible for compensation from a settlement with accessiBe over allegations that the software provider made misleading claims about its automated accessibility tool, accessWidget. The FTC’s January 2025 complaint alleged that, despite accessiBe’s claims, its plug-in accessWidget failed to consistently make businesses’ websites compliant with Web Content Accessibility Guidelines and that its claims were false, misleading or unsubstantiated. The complaint also alleged that accessiBe deceptively formatted third-party articles and reviews to appear as if they were independent opinions and failed to disclose the company’s material connections to the supposedly objective reviewers. Image Under the terms of the settlement , accessiBe was ordered to pay $1 million, which is being used to provide refunds to businesses that purchased accessWidget licenses. The company was also barred from making representations about its automated products and Web Content Accessibility Guidelines compliance, unless it has the evidence to support such claims. The agency is notifying 8,960 businesses by email that they may be eligible for compensa",
+      "origin": "feed",
+      "discovered_at": "2026-12-17T16:41:24+00:00",
+      "signal": true
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-17T16:41:24+00:00",
+      "mode": "live feed attempt",
+      "added": 4,
+      "revised": 0,
+      "sources": [
+        {
+          "source": "GAO reports",
+          "url": "https://www.gao.gov/rss/reports.xml",
+          "status": "ok",
+          "candidates": 18,
+          "skipped": 7
+        },
+        {
+          "source": "FTC consumer protection",
+          "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
+          "status": "ok",
+          "candidates": 29,
+          "skipped": 1
+        },
+        {
+          "source": "FTC competition",
+          "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
+          "status": "ok",
+          "candidates": 27,
+          "skipped": 3
+        }
+      ]
+    },
     {
       "at": "2026-12-17T08:35:23+00:00",
       "mode": "live feed attempt",
@@ -2475,35 +2552,6 @@
       "at": "2026-12-01T07:01:40+00:00",
       "mode": "live feed attempt",
       "added": 0,
-      "revised": 0,
-      "sources": [
-        {
-          "source": "GAO reports",
-          "url": "https://www.gao.gov/rss/reports.xml",
-          "status": "ok",
-          "candidates": 23,
-          "skipped": 2
-        },
-        {
-          "source": "FTC consumer protection",
-          "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
-          "status": "ok",
-          "candidates": 29,
-          "skipped": 1
-        },
-        {
-          "source": "FTC competition",
-          "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
-          "status": "ok",
-          "candidates": 28,
-          "skipped": 2
-        }
-      ]
-    },
-    {
-      "at": "2026-11-30T15:41:43+00:00",
-      "mode": "live feed attempt",
-      "added": 2,
       "revised": 0,
       "sources": [
         {
