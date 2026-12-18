@@ -1704,9 +1704,86 @@
       "origin": "feed",
       "discovered_at": "2026-12-17T16:41:24+00:00",
       "signal": true
+    },
+    {
+      "id": "AUTO-79680e083ce52044",
+      "title": "Medicare Payment Rates: CMS Has Not Fully Addressed Known Issues in Its Process for Valuing Clinician Services",
+      "url": "https://www.gao.gov/products/gao-27-108512",
+      "published": "Fri, 18 Dec 2026 07:26:56 -0500",
+      "source": "GAO reports",
+      "category": "Health",
+      "summary": "What GAO Found The Centers for Medicare & Medicaid Services (CMS) sets fee-for-service Medicare payment rates for around 10,000 services in the physician fee schedule based on estimates of resources needed to provide each service—known as relative values. CMS’s process for setting and changing relative values includes obtaining input from the American Medical Association/Specialty Society Relative Value Scale Update Committee (RUC)—a group comprising representatives from different medical specialty societies. GAO’s analysis of agency data shows that in 2024, CMS relied on relative value recommendations from the RUC for 70 of the 89 services it reviewed. CMS’s Process for Setting and Changing Relative Values In a 2015 report, GAO-15-434, GAO reported that CMS’s process for setting relative values may not ensure accurate payment rates. One key change CMS incorporated to its relative value process since 2015 was the application of an efficiency adjustment in 2026 that accounts for technological advances and workflow improvements for certain services. However, CMS has not fully implemented two of the recommendations in GAO’s 2015 report. First, GAO recommended that CMS incorporate data",
+      "origin": "feed",
+      "discovered_at": "2026-12-18T16:21:45+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-9b02d0a8ff198297",
+      "title": "Grants.gov: HHS Can Improve the User Experience Through Better Feedback and Data Quality",
+      "url": "https://www.gao.gov/products/gao-27-108626",
+      "published": "Fri, 18 Dec 2026 07:16:37 -0500",
+      "source": "GAO reports",
+      "category": "Technology",
+      "summary": "What GAO Found Grantee organizations and federal agencies GAO interviewed identified several strengths and weaknesses of Grants.gov. For example, users appreciated that the website provided a central location to find federal grants and offered helpful training materials. However, officials from most federal grantmaking agencies GAO interviewed reported that communication with the Department of Health and Human Services (HHS), which manages Grants.gov, regarding updates to the website had not been sufficient. Agency officials also said HHS needed to take a more proactive approach in soliciting their input for improvements to Grants.gov. By consulting agencies in this way, HHS can better understand challenges experienced by both agency and grantee users and further improve the site. In assessing the quality of information on the website, GAO found that key fields shown in grant listings were frequently missing data. For example, information on the expected number of awards and total program funding were each missing or displayed as zero for 40 percent of listings from 2021 to 2025. Prospective grantees said this information was important to decide whether to apply for an award. Witho",
+      "origin": "feed",
+      "discovered_at": "2026-12-18T16:21:45+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-e3744fafdf99b9ac",
+      "title": "Tribal Issues: HUD Should Address Challenges with Using Homelessness Assistance",
+      "url": "https://www.gao.gov/products/gao-27-108024",
+      "published": "Fri, 18 Dec 2026 07:22:27 -0500",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "What GAO Found About 3 percent of the people experiencing homelessness in shelters or on the street on a single night in 2025 identified as American Indian or Alaska Native, according to Department of Housing and Urban Development (HUD) estimates. In addition, prior HUD and GAO research, along with the 19 Tribes and tribal organizations GAO contacted, identified widespread doubling up (or temporarily staying with others) in tribal communities. These Tribes and tribal organizations described using varied strategies to address homelessness, such as operating emergency shelters or transitional housing and providing supportive services. Tribal Emergency Shelter in Alaska and Transitional Housing Facility in Minnesota Tribes can use 14 federal grant programs to address housing needs of people experiencing homelessness. Some programs are homelessness-focused, such as HUD’s Continuum of Care (CoC) program, and some are not. Few Tribes have received grants from homelessness-focused programs since 2018, according to federal grant data. Tribes were more likely to use HUD’s Indian Housing Block Grant than other programs for homelessness-related activities. Many Tribes and tribal organizations",
+      "origin": "feed",
+      "discovered_at": "2026-12-18T16:21:45+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-70338d017cf74f59",
+      "title": "Generic Drugs: Considerations as HHS Takes Actions to Support Domestic Manufacturing",
+      "url": "https://www.gao.gov/products/gao-27-108791",
+      "published": "Fri, 18 Dec 2026 08:43:17 -0500",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "What GAO Found Overreliance on critical drugs and their key components from foreign sources threatens national security, according to Congress and industry experts. The Department of Health and Human Services (HHS) supports domestic generic drug manufacturing by awarding funds to increase manufacturing capacity and support innovative technology; providing regulatory incentives and issuing guidance; and exploring federal payment practices for domestically made drugs. Most of the active pharmaceutical ingredients used in 83 generic drugs identified as essential by HHS did not have a U.S. manufacturer, according to a 2026 federal study (see figure for components of a drug). This study, based on a survey, also found that less than a quarter of selected generic drug suppliers were in the U.S., and concluded that the U.S. relies heavily on foreign suppliers. Additionally, some generic drug manufacturers reported idle capacity at their U.S. establishments in 2023. Simplified Rendering of the Components of a Drug Nonfederal stakeholders and manufacturers discussed challenges with building and sustaining a generic drug industrial base. These stem from market conditions for generic drugs—low",
+      "origin": "feed",
+      "discovered_at": "2026-12-18T16:21:45+00:00",
+      "signal": true
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-18T16:21:45+00:00",
+      "mode": "live feed attempt",
+      "added": 4,
+      "revised": 0,
+      "sources": [
+        {
+          "source": "GAO reports",
+          "url": "https://www.gao.gov/rss/reports.xml",
+          "status": "ok",
+          "candidates": 16,
+          "skipped": 9
+        },
+        {
+          "source": "FTC consumer protection",
+          "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
+          "status": "ok",
+          "candidates": 29,
+          "skipped": 1
+        },
+        {
+          "source": "FTC competition",
+          "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
+          "status": "ok",
+          "candidates": 26,
+          "skipped": 4
+        }
+      ]
+    },
     {
       "at": "2026-12-18T08:27:32+00:00",
       "mode": "live feed attempt",
@@ -2523,35 +2600,6 @@
       "at": "2026-12-04T17:06:39+00:00",
       "mode": "live feed attempt",
       "added": 0,
-      "revised": 0,
-      "sources": [
-        {
-          "source": "GAO reports",
-          "url": "https://www.gao.gov/rss/reports.xml",
-          "status": "ok",
-          "candidates": 23,
-          "skipped": 2
-        },
-        {
-          "source": "FTC consumer protection",
-          "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
-          "status": "ok",
-          "candidates": 29,
-          "skipped": 1
-        },
-        {
-          "source": "FTC competition",
-          "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
-          "status": "ok",
-          "candidates": 28,
-          "skipped": 2
-        }
-      ]
-    },
-    {
-      "at": "2026-12-04T06:52:28+00:00",
-      "mode": "live feed attempt",
-      "added": 12,
       "revised": 0,
       "sources": [
         {
