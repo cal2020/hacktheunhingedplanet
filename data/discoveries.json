@@ -1752,9 +1752,50 @@
       "origin": "feed",
       "discovered_at": "2026-12-18T16:21:45+00:00",
       "signal": true
+    },
+    {
+      "id": "AUTO-eaf010aa75ed870e",
+      "title": "Navy Submarine Construction Programs: Persistent Challenges Hinder Progress",
+      "url": "https://www.gao.gov/products/gao-27-109418",
+      "published": "Mon, 21 Dec 2026 07:20:55 -0500",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "What GAO Found The Columbia class ballistic missile submarine—the sea-based leg of the nuclear triad—is the Department of Defense’s (DOD) top acquisition priority, and it is set to replace a retiring submarine to avoid a deterrence gap. Further, to retain its preeminence undersea, the U.S. will also need to rely on the technological superiority of Virginia class attack submarines. Achieving the Navy’s goal of producing one Columbia class submarine and two Virginia class submarines annually represents a significant increase in the current production rate. Columbia and Virginia Class Submarines Since 2024, GAO has regularly reported that both submarine classes continue to experience persistent and significant construction delays and cost increases. DOD and the Navy have taken steps to mitigate these challenges, but these efforts have not improved performance trends. Performance trends. The lead Columbia class submarine was 18 months or more behind its contracted delivery date, based on program estimates as of July 2025. In addition, acquisition costs had increased by $11.7 billion. Estimated construction durations for the most recent increment of Virginia class submarines continue to",
+      "origin": "feed",
+      "discovered_at": "2026-12-21T15:44:41+00:00",
+      "signal": true
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-21T15:44:42+00:00",
+      "mode": "live feed attempt",
+      "added": 1,
+      "revised": 0,
+      "sources": [
+        {
+          "source": "GAO reports",
+          "url": "https://www.gao.gov/rss/reports.xml",
+          "status": "ok",
+          "candidates": 15,
+          "skipped": 10
+        },
+        {
+          "source": "FTC consumer protection",
+          "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
+          "status": "ok",
+          "candidates": 29,
+          "skipped": 1
+        },
+        {
+          "source": "FTC competition",
+          "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
+          "status": "ok",
+          "candidates": 26,
+          "skipped": 4
+        }
+      ]
+    },
     {
       "at": "2026-12-21T05:52:47+00:00",
       "mode": "live feed attempt",
@@ -2579,35 +2620,6 @@
           "status": "ok",
           "candidates": 22,
           "skipped": 3
-        },
-        {
-          "source": "FTC consumer protection",
-          "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
-          "status": "ok",
-          "candidates": 29,
-          "skipped": 1
-        },
-        {
-          "source": "FTC competition",
-          "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
-          "status": "ok",
-          "candidates": 28,
-          "skipped": 2
-        }
-      ]
-    },
-    {
-      "at": "2026-12-09T04:52:41+00:00",
-      "mode": "live feed attempt",
-      "added": 0,
-      "revised": 0,
-      "sources": [
-        {
-          "source": "GAO reports",
-          "url": "https://www.gao.gov/rss/reports.xml",
-          "status": "ok",
-          "candidates": 23,
-          "skipped": 2
         },
         {
           "source": "FTC consumer protection",
