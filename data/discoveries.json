@@ -1764,9 +1764,50 @@
       "origin": "feed",
       "discovered_at": "2026-12-21T15:44:41+00:00",
       "signal": true
+    },
+    {
+      "id": "AUTO-1fe51de627edeaa0",
+      "title": "FTC Order Puts Private Equity Roll-up to Sleep by Requiring U.S. Anesthesia Partners to Unwind Acquisition Spree in Texas",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-puts-private-equity-roll-sleep-requiring-us-anesthesia-partners-unwind-acquisition-spree",
+      "published": "Mon, 21 Dec 2026 07:00:00 -0500",
+      "source": "FTC competition",
+      "category": "Governance",
+      "summary": "The Federal Trade Commission secured the largest healthcare provider divestiture in recent history by requiring U.S. Anesthesia Partners (USAP), a dominant provider of anesthesia services, to unwind its massive consolidation of anesthesia services in Texas. The proposed stipulated final order paves the way for more competitive healthcare markets that will benefit American patients. The order highlights the Commission’s continued commitment to aggressively pursue anticompetitive consolidation of healthcare providers, which forces consumers to pay more for necessary medical care. “The trend toward increased consolidation in healthcare markets is deeply concerning and can mean higher bills and worse care for patients,” said Daniel Guarnera, Director of the FTC’s Bureau of Competition. “Today’s precedent-setting order shows that the FTC will take action to unwind anticompetitive roll-ups of healthcare providers. The divestitures and additional relief in today’s order will help restore competition in anesthesiology markets that fell victim to anticompetitive consolidation years ago, and, in the process, help drive down healthcare bills for patients.” The settlement resolves charges, bro",
+      "origin": "feed",
+      "discovered_at": "2026-12-21T23:05:44+00:00",
+      "signal": true
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-21T23:05:44+00:00",
+      "mode": "live feed attempt",
+      "added": 1,
+      "revised": 0,
+      "sources": [
+        {
+          "source": "GAO reports",
+          "url": "https://www.gao.gov/rss/reports.xml",
+          "status": "ok",
+          "candidates": 15,
+          "skipped": 10
+        },
+        {
+          "source": "FTC consumer protection",
+          "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
+          "status": "ok",
+          "candidates": 29,
+          "skipped": 1
+        },
+        {
+          "source": "FTC competition",
+          "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
+          "status": "ok",
+          "candidates": 26,
+          "skipped": 4
+        }
+      ]
+    },
     {
       "at": "2026-12-21T15:44:42+00:00",
       "mode": "live feed attempt",
@@ -2583,35 +2624,6 @@
       "at": "2026-12-10T10:30:05+00:00",
       "mode": "live feed attempt",
       "added": 2,
-      "revised": 0,
-      "sources": [
-        {
-          "source": "GAO reports",
-          "url": "https://www.gao.gov/rss/reports.xml",
-          "status": "ok",
-          "candidates": 22,
-          "skipped": 3
-        },
-        {
-          "source": "FTC consumer protection",
-          "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
-          "status": "ok",
-          "candidates": 29,
-          "skipped": 1
-        },
-        {
-          "source": "FTC competition",
-          "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
-          "status": "ok",
-          "candidates": 28,
-          "skipped": 2
-        }
-      ]
-    },
-    {
-      "at": "2026-12-09T21:20:21+00:00",
-      "mode": "live feed attempt",
-      "added": 5,
       "revised": 0,
       "sources": [
         {
