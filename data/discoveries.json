@@ -1776,9 +1776,110 @@
       "origin": "feed",
       "discovered_at": "2026-12-21T23:05:44+00:00",
       "signal": true
+    },
+    {
+      "id": "AUTO-77b07d294fe0cf51",
+      "title": "Drug Safety: Challenges with Changes in Third Parties Administering Drug Risk Mitigation Programs and FDA’s Response",
+      "url": "https://www.gao.gov/products/gao-27-108624",
+      "published": "Tue, 22 Dec 2026 07:24:32 -0500",
+      "source": "GAO reports",
+      "category": "Health",
+      "summary": "What GAO Found For drugs with a risk of serious adverse events, the Food and Drug Administration (FDA) can require drug sponsors to establish a drug safety program known as arisk evaluation and mitigation strategy (REMS) program. REMS programs can require, for example, providers to receive training before prescribing the medication or patients to be monitored for adverse effects of the medication. The majority ofREMS programs are administered by a third party instead of the drug sponsor, according to FDA officials as well as representatives from most drug sponsors and third-party administrators GAO interviewed. Third-party administrators typically perform operational functions, such as hosting an online portal to support patient or provider enrollment in the REMS program, according to FDA. While drug sponsors change third-party administrators infrequently, according to FDA officials and representatives from most drug sponsors, such changes have caused disruptions for patients and providers participating in some REMS programs. Specifically, patients, providers, and pharmacists in two of the four selected REMS programs GAO reviewed experienced challenges after changes in 2021. For in",
+      "origin": "feed",
+      "discovered_at": "2026-12-22T15:56:58+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-c49e3b0664e3572f",
+      "title": "Foreign Animal Diseases: USDA and DHS Could Improve Collaboration to Better Manage Risks",
+      "url": "https://www.gao.gov/products/gao-27-108210",
+      "published": "Tue, 22 Dec 2026 06:53:53 -0500",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "What GAO Found Through the Agricultural Quarantine Inspection program, the Animal and Plant Health Inspection Service (APHIS) and U.S. Customs and Border Protection (CBP) use risk-based approaches to prevent the introduction of foreign animal diseases and pests through U.S. ports of entry. For example, the agencies coordinate inspections of passengers and cargo to intercept diseases and pests and seize prohibited materials. The agencies adapt their approaches as circumstances change. For example, as travel declined during the COVID-19 pandemic, CBP shifted inspections from passengers to cargo. However, agency officials and stakeholders expressed concerns that a sharp decrease in APHIS staff levels could hamper the agencies’ risk management efforts and ability to respond to outbreaks. Amid workforce reduction efforts across the federal government throughout 2025 and the first half of 2026, APHIS staff levels decreased by 21 percent, including an 18 percent decrease in veterinarians—historically a difficult position for APHIS to fill. CBP’s overall staff levels increased by 5 percent during this time. APHIS officials told GAO that the agency has not conducted a formal analysis to det",
+      "origin": "feed",
+      "discovered_at": "2026-12-22T15:56:58+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-de3dbc484bc71a29",
+      "title": "Child Care: Options to Address Potential Benefits and Risks from Growth of Investor-Backed Providers",
+      "url": "https://www.gao.gov/products/gao-27-108109",
+      "published": "Tue, 22 Dec 2026 07:04:43 -0500",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "What GAO Found GAO’s analysis of available data indicates that eight of the 10 largest child care programs are owned by private equity firms or publicly traded. These programs expanded more quickly than the broader center-based child care sector over the last decade. These investor-backed child care programs reported an estimated combined capacity of over 765,000 slots across more than 5,200 centers in 2025. This represents an increase of about 22 percent in capacity and 20 percent in the number of centers since 2016. Investor-backed centers were located in 46 states and in higher-income and more urban neighborhoods than surrounding metropolitan areas and the nation as a whole. Representatives of investor-backed programs GAO interviewed said decisions about whether families can use federal child care subsidies to pay for care reside with individual centers. Characteristics of Investor-Backed Child Care Center Locations, 2025 and 2026 Selected stakeholders said investor-backed child care programs might expand access to capital, support improved operations, enhance the standardization of services, and increase the supply of care. At the same time, they raised concerns that investor-b",
+      "origin": "feed",
+      "discovered_at": "2026-12-22T15:56:58+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-f337f5c632ab052f",
+      "title": "Economic Development Administration: Selected Small Communities Face Challenges Applying for Grants",
+      "url": "https://www.gao.gov/products/gao-27-108729",
+      "published": "Tue, 22 Dec 2026 07:18:55 -0500",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "What GAO Found The Economic Development Administration (EDA) provides grants to support state and local economic development activities, including planning, technical assistance, and infrastructure construction. Applicants seeking EDA funding must demonstrate project readiness and financial and administrative capacity. Small communities (fewer than 10,000 residents) and other applicants may receive support in meeting these requirements from consultants, engineers, or economic development districts, which support regional economic development planning. Applicants also may receive support from EDA field staff. The number of these staff declined from 37 in fiscal year 2019 to 29 in fiscal year 2026, and the number serving multiple states or districts increased. In a nongeneralizable questionnaire on the challenges small communities face when applying for EDA grants, community and economic development district officials most frequently identified financial capacity as a major challenge. Major Financial Challenges Small Communities Identified When Applying for EDA Grants In a separate questionnaire on potential options for addressing application challenges, at least eight of 14 responde",
+      "origin": "feed",
+      "discovered_at": "2026-12-22T15:56:58+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-0d65e7d824b2f9f2",
+      "title": "FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children’s Privacy",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
+      "published": "Tue, 22 Dec 2026 07:00:00 -0500",
+      "source": "FTC consumer protection",
+      "category": "Governance",
+      "summary": "The Federal Trade Commission, along with Pennsylvania and Utah, sued the popular gaming service Roblox and its CEO for failing to protect children and teens from predators on the service, deceiving parents and users about Roblox’s safety protections—including parents’ ability to block children from connecting with adults and sexual predators—and violating the Children’s Online Privacy Protection Rule and state laws. “Roblox has known for years that its failure to provide a meaningful opportunity for parental oversight exposed children to sexual predators, yet it consistently failed to take basic steps to address this grievous problem,” said FTC Chairman Andrew N. Ferguson. “Protecting children online is, and will remain , a top priority for the FTC under President Trump, and we will hold accountable companies that make the Internet a dangerous place for kids.” In a complaint filed partially under seal , the FTC, the Pennsylvania attorney general and Utah Division of Consumer Protection allege that Roblox and its co-founder and CEO David Baszucki promoted the gaming site as a safe place for children while repeatedly taking steps to protect Roblox’s profits at the expense of child sa",
+      "origin": "feed",
+      "discovered_at": "2026-12-22T15:56:58+00:00",
+      "signal": true
+    },
+    {
+      "id": "AUTO-97eea15811601cbf",
+      "title": "FTC Warns Four Companies About Compliance with Children’s Privacy Law",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-warns-four-companies-about-compliance-childrens-privacy-law",
+      "published": "Tue, 22 Dec 2026 07:00:00 -0500",
+      "source": "FTC consumer protection",
+      "category": "Governance",
+      "summary": "The Federal Trade Commission sent letters to four operators of apps and websites that may be child directed warning them that their data collection and use practices may violate the Children’s Online Privacy Protection Rule. The COPPA Rule requires websites, apps and other online services that are directed to children under 13, and those with actual knowledge that they are collecting information from children under 13, to notify parents and obtain their verifiable parental consent before collecting, using and disclosing personal information from children. “The FTC is committed to ensuring that parents—not companies—make choices about the collection, use and disclosure of children’s personal information online,” said Christopher Mufarrige, Director of the FTC’s Bureau of Consumer Protection. “Companies that are subject to the COPPA Rule are responsible for ensuring they comply, and those that fail to do so, can expect to hear from the FTC.” Last year, the FTC updated the COPPA Rule to provide additional protections for children, such as requiring additional transparency from operators about their use of persistent identifiers, which can track a user’s activities over time and across",
+      "origin": "feed",
+      "discovered_at": "2026-12-22T15:56:58+00:00",
+      "signal": true
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-22T15:56:59+00:00",
+      "mode": "live feed attempt",
+      "added": 6,
+      "revised": 0,
+      "sources": [
+        {
+          "source": "GAO reports",
+          "url": "https://www.gao.gov/rss/reports.xml",
+          "status": "ok",
+          "candidates": 16,
+          "skipped": 9
+        },
+        {
+          "source": "FTC consumer protection",
+          "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
+          "status": "ok",
+          "candidates": 29,
+          "skipped": 1
+        },
+        {
+          "source": "FTC competition",
+          "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
+          "status": "ok",
+          "candidates": 26,
+          "skipped": 4
+        }
+      ]
+    },
     {
       "at": "2026-12-22T06:50:20+00:00",
       "mode": "live feed attempt",
@@ -2603,35 +2704,6 @@
           "status": "ok",
           "candidates": 22,
           "skipped": 3
-        },
-        {
-          "source": "FTC consumer protection",
-          "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
-          "status": "ok",
-          "candidates": 29,
-          "skipped": 1
-        },
-        {
-          "source": "FTC competition",
-          "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
-          "status": "ok",
-          "candidates": 28,
-          "skipped": 2
-        }
-      ]
-    },
-    {
-      "at": "2026-12-11T05:58:28+00:00",
-      "mode": "live feed attempt",
-      "added": 5,
-      "revised": 0,
-      "sources": [
-        {
-          "source": "GAO reports",
-          "url": "https://www.gao.gov/rss/reports.xml",
-          "status": "ok",
-          "candidates": 24,
-          "skipped": 1
         },
         {
           "source": "FTC consumer protection",
