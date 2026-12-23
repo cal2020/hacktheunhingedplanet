@@ -1848,9 +1848,50 @@
       "origin": "feed",
       "discovered_at": "2026-12-22T15:56:58+00:00",
       "signal": true
+    },
+    {
+      "id": "AUTO-11366bf4f3d5f350",
+      "title": "Federal Trade Commission Approves Order Preserving Competition in Market for Wound Care Products",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/federal-trade-commission-approves-order-preserving-competition-market-wound-care-products",
+      "published": "Tue, 22 Dec 2026 07:00:00 -0500",
+      "source": "FTC competition",
+      "category": "Economy",
+      "summary": "The Federal Trade Commission has approved a proposed order requiring MiMedx Group Inc. to relinquish exclusive distribution rights for a specialized surgical wound care product before it can acquire Sanara MedTech Inc., which makes a competing surgical wound care product. The order will help preserve competition in the market for surgical hydrolyzed collagen, which is used primarily for orthopedic and spinal surgeries to aid in the management of surgical wounds. The FTC alleged in a complaint that the transaction could reduce competition between the two surgical hydrolyzed collagen products, Sanara’s CellerateRX and Hydrelix, which MiMedx currently distributes under an exclusive agreement with Summit Products Group LLC. By giving MiMedx control over both products, the transaction could result in higher prices, reduced availability, lower quality and diminished incentives to innovate. Under the proposed order , MiMedx will be required to relinquish its exclusive distribution rights to Hydrelix and transfer those rights back to Summit or to an alternate distributor approved by Summit, preserving Hydrelix as an independent competitive alternative to CellerateRX. “This order will ensur",
+      "origin": "feed",
+      "discovered_at": "2026-12-23T02:33:59+00:00",
+      "signal": true
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-23T02:33:59+00:00",
+      "mode": "live feed attempt",
+      "added": 1,
+      "revised": 0,
+      "sources": [
+        {
+          "source": "GAO reports",
+          "url": "https://www.gao.gov/rss/reports.xml",
+          "status": "ok",
+          "candidates": 16,
+          "skipped": 9
+        },
+        {
+          "source": "FTC consumer protection",
+          "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
+          "status": "ok",
+          "candidates": 29,
+          "skipped": 1
+        },
+        {
+          "source": "FTC competition",
+          "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
+          "status": "ok",
+          "candidates": 26,
+          "skipped": 4
+        }
+      ]
+    },
     {
       "at": "2026-12-22T21:32:56+00:00",
       "mode": "live feed attempt",
@@ -2665,35 +2706,6 @@
     },
     {
       "at": "2026-12-13T06:30:03+00:00",
-      "mode": "live feed attempt",
-      "added": 0,
-      "revised": 0,
-      "sources": [
-        {
-          "source": "GAO reports",
-          "url": "https://www.gao.gov/rss/reports.xml",
-          "status": "ok",
-          "candidates": 21,
-          "skipped": 4
-        },
-        {
-          "source": "FTC consumer protection",
-          "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
-          "status": "ok",
-          "candidates": 29,
-          "skipped": 1
-        },
-        {
-          "source": "FTC competition",
-          "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
-          "status": "ok",
-          "candidates": 28,
-          "skipped": 2
-        }
-      ]
-    },
-    {
-      "at": "2026-12-12T14:54:43+00:00",
       "mode": "live feed attempt",
       "added": 0,
       "revised": 0,
