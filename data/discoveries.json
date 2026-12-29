@@ -1860,9 +1860,50 @@
       "origin": "feed",
       "discovered_at": "2026-12-23T02:33:59+00:00",
       "signal": true
+    },
+    {
+      "id": "AUTO-e02cfcf2e55dd150",
+      "title": "Terrorist Watchlist: Key Issues for Federal Agencies and Congress",
+      "url": "https://www.gao.gov/products/gao-27-109578",
+      "published": "Tue, 29 Dec 2026 07:16:04 -0500",
+      "source": "GAO reports",
+      "category": "Governance",
+      "summary": "Federal agencies and nonfederal partners use the terrorist watchlist, also known as the Terrorist Screening Dataset, to identify those with a nexus to terrorism who may pose a threat to national security. Challenges with the terrorist watchlist remain as do opportunities for federal agencies and Congress to address them. The Big Picture More than 25 years after the attacks on 9/11, the United States remains vigilant against potential acts of terrorism. In 2003, Homeland Security Presidential Directive-6 established the Threat Screening Center to consolidate the federal government’s approach to terrorism screening and provide for the appropriate and lawful use of terrorist information in screening processes. To help consolidate and share information about individuals who may pose terrorist threats to the United States, the federal government created the terrorist watchlist. The watchlist is an unclassified but sensitive dataset containing biographic and biometric (e.g., fingerprints, photographs, iris scans) identifying information about individuals with a nexus to domestic or international terrorism. Federal agencies use the terrorist watchlist and its subsets to inform their scree",
+      "origin": "feed",
+      "discovered_at": "2026-12-29T21:18:39+00:00",
+      "signal": true
     }
   ],
   "runs": [
+    {
+      "at": "2026-12-29T21:18:40+00:00",
+      "mode": "live feed attempt",
+      "added": 1,
+      "revised": 0,
+      "sources": [
+        {
+          "source": "GAO reports",
+          "url": "https://www.gao.gov/rss/reports.xml",
+          "status": "ok",
+          "candidates": 15,
+          "skipped": 10
+        },
+        {
+          "source": "FTC consumer protection",
+          "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
+          "status": "ok",
+          "candidates": 29,
+          "skipped": 1
+        },
+        {
+          "source": "FTC competition",
+          "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
+          "status": "ok",
+          "candidates": 26,
+          "skipped": 4
+        }
+      ]
+    },
     {
       "at": "2026-12-29T12:46:07+00:00",
       "mode": "live feed attempt",
@@ -2677,35 +2718,6 @@
     },
     {
       "at": "2026-12-20T23:40:36+00:00",
-      "mode": "live feed attempt",
-      "added": 0,
-      "revised": 0,
-      "sources": [
-        {
-          "source": "GAO reports",
-          "url": "https://www.gao.gov/rss/reports.xml",
-          "status": "ok",
-          "candidates": 16,
-          "skipped": 9
-        },
-        {
-          "source": "FTC consumer protection",
-          "url": "https://www.ftc.gov/feeds/press-release-consumer-protection.xml",
-          "status": "ok",
-          "candidates": 29,
-          "skipped": 1
-        },
-        {
-          "source": "FTC competition",
-          "url": "https://www.ftc.gov/feeds/press-release-competition.xml",
-          "status": "ok",
-          "candidates": 26,
-          "skipped": 4
-        }
-      ]
-    },
-    {
-      "at": "2026-12-20T18:35:19+00:00",
       "mode": "live feed attempt",
       "added": 0,
       "revised": 0,
